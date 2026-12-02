@@ -36,7 +36,7 @@
 
 ### [Rahularya01/pi-antigravity](https://github.com/Rahularya01/pi-antigravity)
 
-### [seakee/CPA-Manager-Plus](https://github.com/seakee/CPA-Manager-Plus)
+### [cpamp-hq/cpamp](https://github.com/cpamp-hq/cpamp)
 - **Description:** A self-hosted CPA / CLIProxyAPI management panel and AI gateway observability dashboard for requests, usage, cost, quota, failures, and account health.
 
 ### [iebb/mithka](https://github.com/iebb/mithka)
