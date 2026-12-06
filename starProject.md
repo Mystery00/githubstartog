@@ -1,3 +1,6 @@
+### [EchoSixHIYA/WebSpeak-client-for-TeamSpeak](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak)
+- **Description:** A self-hosted TeamSpeak web client and browser gateway. Join TeamSpeak 3/6 voice channels directly from your browser — no TeamSpeak client required.
+
 ### [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)
 - **Description:** Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.
 
