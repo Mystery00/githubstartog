@@ -1,3 +1,6 @@
+### [HSSkyBoy/bsb-mirror](https://github.com/HSSkyBoy/bsb-mirror)
+- **Description:** Tencent EdgeOne edge mirror proxy for BilibiliSponsorBlock
+
 ### [EchoSixHIYA/WebSpeak-client-for-TeamSpeak](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak)
 - **Description:** A self-hosted TeamSpeak web client and browser gateway. Join TeamSpeak 3/6 voice channels directly from your browser — no TeamSpeak client required.
 
