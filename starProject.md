@@ -5,7 +5,7 @@
 - **Description:** A self-hosted TeamSpeak web client and browser gateway. Join TeamSpeak 3/6 voice channels directly from your browser — no TeamSpeak client required.
 
 ### [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)
-- **Description:** Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.
+- **Description:** Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.
 
 ### [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool)
 - **Description:** ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。
