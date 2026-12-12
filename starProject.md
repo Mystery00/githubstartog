@@ -1,3 +1,6 @@
+### [anshpay/simbox](https://github.com/anshpay/simbox)
+- **Description:** Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.
+
 ### [HSSkyBoy/bsb-mirror](https://github.com/HSSkyBoy/bsb-mirror)
 - **Description:** Tencent EdgeOne edge mirror proxy for BilibiliSponsorBlock
 
@@ -126,7 +129,7 @@
 - **Description:** Go bindings for libdqlite
 
 ### [mi0e/BiliBiliDropsMiner](https://github.com/mi0e/BiliBiliDropsMiner)
-- **Description:** B站直播掉宝助手，支持多线程加速
+- **Description:** B站直播掉宝助手，支持多线程加速。Track and automate Bilibili livestream drops (similar to Twitch Drops) with WebUI & Docker support
 
 ### [owu/wsl-dashboard](https://github.com/owu/wsl-dashboard)
 - **Description:** A GUI manager for WSL featuring a modern UI — a lightweight, low‑memory, high‑performance dashboard to manage WSL instances.  Install, list, start, stop, unregister, and configure your WSL distros​ from one place.

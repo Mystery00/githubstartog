@@ -1,5 +1,34 @@
 [
   {
+    "name": "simbox",
+    "full_name": "anshpay/simbox",
+    "url": "https://api.github.com/repos/anshpay/simbox",
+    "html_url": "https://github.com/anshpay/simbox",
+    "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+    "homepage": null,
+    "language": "Python",
+    "topics": [
+      "apple",
+      "devtools",
+      "ios-simulator",
+      "kvm",
+      "linux",
+      "macos",
+      "qemu",
+      "swift",
+      "swiftui",
+      "vulkan",
+      "x86sim",
+      "xcode"
+    ],
+    "stargazers_count": 2620,
+    "ai_tag": {
+      "group": "",
+      "tags": null,
+      "desc": ""
+    }
+  },
+  {
     "name": "bsb-mirror",
     "full_name": "HSSkyBoy/bsb-mirror",
     "url": "https://api.github.com/repos/HSSkyBoy/bsb-mirror",
@@ -8,7 +37,7 @@
     "homepage": null,
     "language": "JavaScript",
     "topics": [],
-    "stargazers_count": 48,
+    "stargazers_count": 49,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -48,7 +77,7 @@
     "homepage": null,
     "language": "C++",
     "topics": [],
-    "stargazers_count": 7056,
+    "stargazers_count": 7171,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -64,7 +93,7 @@
     "homepage": "",
     "language": "Python",
     "topics": [],
-    "stargazers_count": 7957,
+    "stargazers_count": 8147,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -112,7 +141,7 @@
       "tauri",
       "terminal"
     ],
-    "stargazers_count": 14125,
+    "stargazers_count": 14223,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -149,7 +178,7 @@
       "youtube-downloader",
       "yt-dlp"
     ],
-    "stargazers_count": 23456,
+    "stargazers_count": 23726,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -172,7 +201,7 @@
       "router",
       "wifi"
     ],
-    "stargazers_count": 952,
+    "stargazers_count": 962,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -195,7 +224,7 @@
       "mousecape",
       "swiftui"
     ],
-    "stargazers_count": 307,
+    "stargazers_count": 308,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -248,7 +277,7 @@
       "worktrees",
       "yc-backed"
     ],
-    "stargazers_count": 175079,
+    "stargazers_count": 177096,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -272,7 +301,7 @@
       "kotlin",
       "multiplatform"
     ],
-    "stargazers_count": 3760,
+    "stargazers_count": 3764,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -296,7 +325,7 @@
       "photo-editing",
       "rust"
     ],
-    "stargazers_count": 84123,
+    "stargazers_count": 84241,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -344,7 +373,7 @@
       "model-context-protocol",
       "oauth"
     ],
-    "stargazers_count": 7771,
+    "stargazers_count": 7772,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -379,7 +408,7 @@
       "tui",
       "workspace-manager"
     ],
-    "stargazers_count": 55196,
+    "stargazers_count": 55256,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -425,7 +454,7 @@
       "request-monitoring",
       "usage-tracking"
     ],
-    "stargazers_count": 4142,
+    "stargazers_count": 4148,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -441,7 +470,7 @@
     "homepage": "https://mithka.ieb.app",
     "language": "Dart",
     "topics": [],
-    "stargazers_count": 866,
+    "stargazers_count": 867,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -462,7 +491,7 @@
       "macos",
       "vcards"
     ],
-    "stargazers_count": 6574,
+    "stargazers_count": 6576,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -478,7 +507,7 @@
     "homepage": "",
     "language": "TypeScript",
     "topics": [],
-    "stargazers_count": 126743,
+    "stargazers_count": 126880,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -499,7 +528,7 @@
       "compose-ui",
       "miuix"
     ],
-    "stargazers_count": 1919,
+    "stargazers_count": 1935,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -515,7 +544,7 @@
     "homepage": "",
     "language": "TypeScript",
     "topics": [],
-    "stargazers_count": 3950,
+    "stargazers_count": 3965,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -540,7 +569,7 @@
       "muse",
       "openai"
     ],
-    "stargazers_count": 60476,
+    "stargazers_count": 60524,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -591,7 +620,7 @@
       "tauri",
       "vue"
     ],
-    "stargazers_count": 33037,
+    "stargazers_count": 33087,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -621,7 +650,7 @@
       "pypi",
       "pypi-mirror"
     ],
-    "stargazers_count": 395,
+    "stargazers_count": 397,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -687,7 +716,7 @@
       "java",
       "minecraft-server"
     ],
-    "stargazers_count": 14625,
+    "stargazers_count": 14626,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -708,7 +737,7 @@
       "gkd-subscription",
       "subscription"
     ],
-    "stargazers_count": 8160,
+    "stargazers_count": 8185,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -745,7 +774,7 @@
       "wxt",
       "youtube-subtitles"
     ],
-    "stargazers_count": 10693,
+    "stargazers_count": 10698,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -819,7 +848,7 @@
       "privacy",
       "shizuku"
     ],
-    "stargazers_count": 2310,
+    "stargazers_count": 2316,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -844,7 +873,7 @@
       "pixel",
       "shizuku"
     ],
-    "stargazers_count": 4199,
+    "stargazers_count": 4206,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -860,7 +889,7 @@
     "homepage": null,
     "language": null,
     "topics": [],
-    "stargazers_count": 938,
+    "stargazers_count": 940,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -889,7 +918,7 @@
       "s3",
       "storage"
     ],
-    "stargazers_count": 14824,
+    "stargazers_count": 14839,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -911,7 +940,7 @@
       "email",
       "mail"
     ],
-    "stargazers_count": 16884,
+    "stargazers_count": 16901,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -983,7 +1012,7 @@
       "data-visualization",
       "harness"
     ],
-    "stargazers_count": 7770,
+    "stargazers_count": 7775,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -1017,7 +1046,7 @@
     "full_name": "mi0e/BiliBiliDropsMiner",
     "url": "https://api.github.com/repos/mi0e/BiliBiliDropsMiner",
     "html_url": "https://github.com/mi0e/BiliBiliDropsMiner",
-    "description": "B站直播掉宝助手，支持多线程加速",
+    "description": "B站直播掉宝助手，支持多线程加速。Track and automate Bilibili livestream drops (similar to Twitch Drops) with WebUI \u0026 Docker support",
     "homepage": "",
     "language": "Python",
     "topics": [],
@@ -1050,7 +1079,7 @@
       "wsl",
       "wsl2"
     ],
-    "stargazers_count": 4258,
+    "stargazers_count": 4263,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -1071,7 +1100,7 @@
       "codex-skills",
       "openclaw-skills"
     ],
-    "stargazers_count": 28369,
+    "stargazers_count": 28384,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -1087,7 +1116,7 @@
     "homepage": "https://agent-browser.dev",
     "language": "Rust",
     "topics": [],
-    "stargazers_count": 56099,
+    "stargazers_count": 56159,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -1103,7 +1132,7 @@
     "homepage": "",
     "language": "Kotlin",
     "topics": [],
-    "stargazers_count": 146,
+    "stargazers_count": 147,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -1138,7 +1167,7 @@
       "productivity",
       "python"
     ],
-    "stargazers_count": 5424,
+    "stargazers_count": 5423,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -1162,7 +1191,7 @@
       "retrofit2",
       "rxjava-android"
     ],
-    "stargazers_count": 37110,
+    "stargazers_count": 37147,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -1178,7 +1207,7 @@
     "homepage": "",
     "language": "Kotlin",
     "topics": [],
-    "stargazers_count": 7344,
+    "stargazers_count": 7362,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -1227,7 +1256,7 @@
       "subagent-driven-development",
       "superpowers"
     ],
-    "stargazers_count": 336274,
+    "stargazers_count": 336715,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -1264,7 +1293,7 @@
       "netease-cloud-music",
       "rust"
     ],
-    "stargazers_count": 173,
+    "stargazers_count": 174,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -1283,7 +1312,7 @@
       "account-manager",
       "antigravity"
     ],
-    "stargazers_count": 35423,
+    "stargazers_count": 35457,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -1329,7 +1358,7 @@
       "player",
       "xtream"
     ],
-    "stargazers_count": 1286,
+    "stargazers_count": 1285,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -1355,7 +1384,7 @@
       "root",
       "shizuku"
     ],
-    "stargazers_count": 7948,
+    "stargazers_count": 7976,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -1413,7 +1442,7 @@
       "security",
       "sso"
     ],
-    "stargazers_count": 26641,
+    "stargazers_count": 26654,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -1471,7 +1500,7 @@
       "uninstall",
       "windows"
     ],
-    "stargazers_count": 77849,
+    "stargazers_count": 77931,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -1523,7 +1552,7 @@
       "wayland",
       "windows"
     ],
-    "stargazers_count": 134635,
+    "stargazers_count": 134846,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -1551,7 +1580,7 @@
       "typescript",
       "visualization"
     ],
-    "stargazers_count": 2199,
+    "stargazers_count": 2200,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -1588,7 +1617,7 @@
       "tv",
       "tvbox"
     ],
-    "stargazers_count": 26570,
+    "stargazers_count": 26597,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -1612,7 +1641,7 @@
       "skydoves",
       "stability"
     ],
-    "stargazers_count": 1668,
+    "stargazers_count": 1666,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -1628,7 +1657,7 @@
     "homepage": "",
     "language": "Vue",
     "topics": [],
-    "stargazers_count": 1666,
+    "stargazers_count": 1669,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -1674,7 +1703,7 @@
       "registry",
       "registry-proxy"
     ],
-    "stargazers_count": 3042,
+    "stargazers_count": 3045,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -1713,7 +1742,7 @@
     "homepage": "",
     "language": "Java",
     "topics": [],
-    "stargazers_count": 867,
+    "stargazers_count": 870,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -1775,7 +1804,7 @@
       "mcp-client",
       "mcp-server"
     ],
-    "stargazers_count": 109905,
+    "stargazers_count": 109916,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -1811,7 +1840,7 @@
       "sql",
       "sqlite"
     ],
-    "stargazers_count": 19251,
+    "stargazers_count": 19241,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -1861,7 +1890,7 @@
       "navidrome",
       "tag"
     ],
-    "stargazers_count": 6255,
+    "stargazers_count": 6256,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -2001,9 +2030,9 @@
     "html_url": "https://github.com/WeChatPadPro/WeChatPadPro",
     "description": "WeChatPadPro 是基于 WeChat Pad 的高级微信管理工具",
     "homepage": "https://t.me/WeChatPadPro1",
-    "language": "Go Template",
+    "language": "Shell",
     "topics": [],
-    "stargazers_count": 2706,
+    "stargazers_count": 2709,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -2052,7 +2081,7 @@
       "react",
       "vite"
     ],
-    "stargazers_count": 1105,
+    "stargazers_count": 1104,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -2102,7 +2131,7 @@
       "mobile",
       "web"
     ],
-    "stargazers_count": 3669,
+    "stargazers_count": 3670,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -2123,7 +2152,7 @@
       "flutter",
       "flutter-apps"
     ],
-    "stargazers_count": 103334,
+    "stargazers_count": 103489,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -2165,7 +2194,7 @@
       "ocr",
       "tools"
     ],
-    "stargazers_count": 3012,
+    "stargazers_count": 3013,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -2181,7 +2210,7 @@
     "homepage": "https://executeautomation.github.io/mcp-playwright/",
     "language": "TypeScript",
     "topics": [],
-    "stargazers_count": 5685,
+    "stargazers_count": 5687,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -2200,7 +2229,7 @@
       "ai",
       "mcp"
     ],
-    "stargazers_count": 99048,
+    "stargazers_count": 99088,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -2222,7 +2251,7 @@
       "weapp",
       "weixin"
     ],
-    "stargazers_count": 18500,
+    "stargazers_count": 18501,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -2255,7 +2284,7 @@
       "update-checker",
       "updater"
     ],
-    "stargazers_count": 22494,
+    "stargazers_count": 22536,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -2282,7 +2311,7 @@
       "minecraft-tool",
       "minecraft-world"
     ],
-    "stargazers_count": 5043,
+    "stargazers_count": 5045,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -2349,7 +2378,7 @@
       "push-notifications",
       "rest-api"
     ],
-    "stargazers_count": 36030,
+    "stargazers_count": 36047,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -2374,7 +2403,7 @@
       "maple-font",
       "maple-mono"
     ],
-    "stargazers_count": 2381,
+    "stargazers_count": 2382,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -2395,7 +2424,7 @@
       "firefox-browser",
       "zen-browser"
     ],
-    "stargazers_count": 46285,
+    "stargazers_count": 46300,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -2529,7 +2558,7 @@
       "skills",
       "workflow"
     ],
-    "stargazers_count": 162849,
+    "stargazers_count": 162893,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -2559,7 +2588,7 @@
       "windows",
       "youtube"
     ],
-    "stargazers_count": 51295,
+    "stargazers_count": 51315,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -2579,7 +2608,7 @@
       "font",
       "typeface"
     ],
-    "stargazers_count": 2407,
+    "stargazers_count": 2408,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -2681,7 +2710,7 @@
     "homepage": "https://termora.app",
     "language": "Kotlin",
     "topics": [],
-    "stargazers_count": 3859,
+    "stargazers_count": 3860,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -2778,7 +2807,7 @@
     "homepage": null,
     "language": "Python",
     "topics": [],
-    "stargazers_count": 1945,
+    "stargazers_count": 1946,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -2839,7 +2868,7 @@
     "homepage": "",
     "language": "Swift",
     "topics": [],
-    "stargazers_count": 944,
+    "stargazers_count": 943,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -2881,7 +2910,7 @@
     "homepage": "",
     "language": "C",
     "topics": [],
-    "stargazers_count": 34534,
+    "stargazers_count": 34543,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -2929,7 +2958,7 @@
       "ui",
       "ui-components"
     ],
-    "stargazers_count": 467,
+    "stargazers_count": 469,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -2956,7 +2985,7 @@
       "swiftui",
       "utility"
     ],
-    "stargazers_count": 30196,
+    "stargazers_count": 30199,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -2978,7 +3007,7 @@
       "fluent-design",
       "kotlin"
     ],
-    "stargazers_count": 747,
+    "stargazers_count": 748,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -3055,7 +3084,7 @@
       "rootless",
       "shizuku"
     ],
-    "stargazers_count": 11199,
+    "stargazers_count": 11208,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -3159,7 +3188,7 @@
       "transfer",
       "transfersh"
     ],
-    "stargazers_count": 15912,
+    "stargazers_count": 15911,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -3182,7 +3211,7 @@
       "mining",
       "twitch"
     ],
-    "stargazers_count": 3507,
+    "stargazers_count": 3513,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -3235,7 +3264,7 @@
       "ssl",
       "ssl-certificate"
     ],
-    "stargazers_count": 5173,
+    "stargazers_count": 5174,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -3262,7 +3291,7 @@
       "x",
       "x11"
     ],
-    "stargazers_count": 53046,
+    "stargazers_count": 53047,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -3401,7 +3430,7 @@
       "terminal",
       "winfetch"
     ],
-    "stargazers_count": 25618,
+    "stargazers_count": 25622,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -3453,7 +3482,7 @@
     "homepage": "https://sing-box.sagernet.org/",
     "language": "Go",
     "topics": [],
-    "stargazers_count": 40826,
+    "stargazers_count": 40847,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -3469,7 +3498,7 @@
     "homepage": "",
     "language": "TypeScript",
     "topics": [],
-    "stargazers_count": 5495,
+    "stargazers_count": 5497,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -3489,7 +3518,7 @@
       "gkd-subscription",
       "typescript"
     ],
-    "stargazers_count": 12241,
+    "stargazers_count": 12243,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -3525,7 +3554,7 @@
     "homepage": "",
     "language": "Shell",
     "topics": [],
-    "stargazers_count": 8536,
+    "stargazers_count": 8535,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -3561,7 +3590,7 @@
       "switchyomega",
       "zeroomega"
     ],
-    "stargazers_count": 8204,
+    "stargazers_count": 8207,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -3598,7 +3627,7 @@
     "homepage": "https://cloudflare.chuhai.tools/",
     "language": null,
     "topics": [],
-    "stargazers_count": 15687,
+    "stargazers_count": 15689,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -3621,7 +3650,7 @@
       "rust",
       "service-discovery"
     ],
-    "stargazers_count": 1621,
+    "stargazers_count": 1620,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -3667,7 +3696,7 @@
       "prometheus",
       "prometheus-exporter"
     ],
-    "stargazers_count": 5993,
+    "stargazers_count": 5994,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -3771,7 +3800,7 @@
       "pdfmerger",
       "self-hosted"
     ],
-    "stargazers_count": 98635,
+    "stargazers_count": 98682,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -3796,7 +3825,7 @@
       "tauri-app",
       "windows"
     ],
-    "stargazers_count": 163779,
+    "stargazers_count": 163943,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -3876,7 +3905,7 @@
       "srv-record",
       "sse-client"
     ],
-    "stargazers_count": 11833,
+    "stargazers_count": 11834,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -3915,7 +3944,7 @@
     "homepage": "",
     "language": "Go",
     "topics": [],
-    "stargazers_count": 4655,
+    "stargazers_count": 4656,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -3931,7 +3960,7 @@
     "homepage": "",
     "language": "Go",
     "topics": [],
-    "stargazers_count": 1195,
+    "stargazers_count": 1196,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -3955,7 +3984,7 @@
       "mime-types",
       "onnx"
     ],
-    "stargazers_count": 18918,
+    "stargazers_count": 18917,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -4016,7 +4045,7 @@
       "kotlin",
       "kotlin-multiplatform"
     ],
-    "stargazers_count": 9051,
+    "stargazers_count": 9052,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -4077,7 +4106,7 @@
     "homepage": "",
     "language": "Swift",
     "topics": [],
-    "stargazers_count": 6377,
+    "stargazers_count": 6378,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -4101,7 +4130,7 @@
       "hacktoberfest",
       "hacktoberfest-accepted"
     ],
-    "stargazers_count": 2571,
+    "stargazers_count": 2572,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -4143,7 +4172,7 @@
       "sangfor",
       "sslvpn"
     ],
-    "stargazers_count": 5651,
+    "stargazers_count": 5649,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -4191,7 +4220,7 @@
       "kotlin-multiplatform",
       "webassembly"
     ],
-    "stargazers_count": 46224,
+    "stargazers_count": 46281,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -4317,7 +4346,7 @@
       "vuejs",
       "website"
     ],
-    "stargazers_count": 41479,
+    "stargazers_count": 41485,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -4418,7 +4447,7 @@
     "homepage": "",
     "language": "Kotlin",
     "topics": [],
-    "stargazers_count": 3633,
+    "stargazers_count": 3634,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -4483,7 +4512,7 @@
       "update-checker",
       "watchtower"
     ],
-    "stargazers_count": 24558,
+    "stargazers_count": 24556,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -4603,7 +4632,7 @@
       "vercel",
       "webui"
     ],
-    "stargazers_count": 88983,
+    "stargazers_count": 88977,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -4619,7 +4648,7 @@
     "homepage": "",
     "language": "Kotlin",
     "topics": [],
-    "stargazers_count": 12302,
+    "stargazers_count": 12311,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -4933,7 +4962,7 @@
       "open-source",
       "wiki"
     ],
-    "stargazers_count": 29482,
+    "stargazers_count": 29487,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -4963,7 +4992,7 @@
       "qwenpaw",
       "webmin"
     ],
-    "stargazers_count": 37629,
+    "stargazers_count": 37641,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -4983,7 +5012,7 @@
       "kubernetes",
       "nginx"
     ],
-    "stargazers_count": 19420,
+    "stargazers_count": 19418,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -4999,7 +5028,7 @@
     "homepage": "",
     "language": "JavaScript",
     "topics": [],
-    "stargazers_count": 4461,
+    "stargazers_count": 4460,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -5204,7 +5233,7 @@
       "terminal",
       "termux"
     ],
-    "stargazers_count": 66776,
+    "stargazers_count": 66836,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -5251,7 +5280,7 @@
       "renderscript",
       "zxing"
     ],
-    "stargazers_count": 2539,
+    "stargazers_count": 2540,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -5267,7 +5296,7 @@
     "homepage": "https://saltplayer.com",
     "language": null,
     "topics": [],
-    "stargazers_count": 7810,
+    "stargazers_count": 7813,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -5283,7 +5312,7 @@
     "homepage": "https://pkg.go.dev/github.com/prometheus/client_golang",
     "language": "Go",
     "topics": [],
-    "stargazers_count": 6053,
+    "stargazers_count": 6054,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -5346,7 +5375,7 @@
       "productivity",
       "whiteboard"
     ],
-    "stargazers_count": 137253,
+    "stargazers_count": 137304,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -5378,7 +5407,7 @@
       "vulnerability-detection",
       "vulnerability-scanners"
     ],
-    "stargazers_count": 40160,
+    "stargazers_count": 40168,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -5420,7 +5449,7 @@
     "homepage": "https://flashcat.cloud/docs/",
     "language": "Go",
     "topics": [],
-    "stargazers_count": 1363,
+    "stargazers_count": 1365,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -5472,7 +5501,7 @@
       "webapp",
       "websocket"
     ],
-    "stargazers_count": 95419,
+    "stargazers_count": 95458,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -5495,7 +5524,7 @@
       "websocket",
       "websockets"
     ],
-    "stargazers_count": 24893,
+    "stargazers_count": 24892,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -5518,7 +5547,7 @@
       "windows11",
       "wsa"
     ],
-    "stargazers_count": 10607,
+    "stargazers_count": 10609,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -5644,7 +5673,7 @@
       "openjdk",
       "openjdk17"
     ],
-    "stargazers_count": 3532,
+    "stargazers_count": 3535,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -5665,7 +5694,7 @@
       "tailscale-server",
       "wireguard"
     ],
-    "stargazers_count": 46786,
+    "stargazers_count": 46796,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -5745,7 +5774,7 @@
     "homepage": "",
     "language": "C++",
     "topics": [],
-    "stargazers_count": 6817,
+    "stargazers_count": 6819,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -5797,7 +5826,7 @@
       "terraform",
       "vscode"
     ],
-    "stargazers_count": 17627,
+    "stargazers_count": 17631,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -5840,7 +5869,7 @@
       "letsencrypt",
       "tls"
     ],
-    "stargazers_count": 14206,
+    "stargazers_count": 14205,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -5863,7 +5892,7 @@
       "resilience",
       "retry"
     ],
-    "stargazers_count": 10821,
+    "stargazers_count": 10822,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -5879,7 +5908,7 @@
     "homepage": "",
     "language": "HTML",
     "topics": [],
-    "stargazers_count": 4975,
+    "stargazers_count": 4977,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -5940,7 +5969,7 @@
       "vpn",
       "wireguard"
     ],
-    "stargazers_count": 40758,
+    "stargazers_count": 40711,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -5998,7 +6027,7 @@
       "font",
       "typeface"
     ],
-    "stargazers_count": 27483,
+    "stargazers_count": 27496,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -6037,7 +6066,7 @@
       "programming-font",
       "programming-ligatures"
     ],
-    "stargazers_count": 13256,
+    "stargazers_count": 13258,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -6063,7 +6092,7 @@
       "rss",
       "rss-feed"
     ],
-    "stargazers_count": 2891,
+    "stargazers_count": 2893,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -6106,7 +6135,7 @@
       "peer-to-peer",
       "synchronization"
     ],
-    "stargazers_count": 91647,
+    "stargazers_count": 91602,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -6132,7 +6161,7 @@
       "material-you",
       "rss-reader"
     ],
-    "stargazers_count": 7775,
+    "stargazers_count": 7782,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -6187,7 +6216,7 @@
       "self-hosted",
       "selfhosted"
     ],
-    "stargazers_count": 345215,
+    "stargazers_count": 345522,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -6216,7 +6245,7 @@
       "self-hosted",
       "self-hosting"
     ],
-    "stargazers_count": 8801,
+    "stargazers_count": 8804,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -6239,7 +6268,7 @@
       "fuse-filesystem",
       "s3"
     ],
-    "stargazers_count": 10052,
+    "stargazers_count": 10053,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -6294,7 +6323,7 @@
       "tls",
       "web-server"
     ],
-    "stargazers_count": 80198,
+    "stargazers_count": 80129,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -6373,7 +6402,7 @@
       "hacktoberfest",
       "telegram"
     ],
-    "stargazers_count": 6410,
+    "stargazers_count": 6411,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -6410,7 +6439,7 @@
     "homepage": "",
     "language": "Python",
     "topics": [],
-    "stargazers_count": 9099,
+    "stargazers_count": 9100,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -6484,7 +6513,7 @@
       "surge",
       "v2ray"
     ],
-    "stargazers_count": 17129,
+    "stargazers_count": 17132,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -6528,7 +6557,7 @@
       "oidc",
       "openid-connect"
     ],
-    "stargazers_count": 2417,
+    "stargazers_count": 2418,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -6585,7 +6614,7 @@
       "librdkafka",
       "producer"
     ],
-    "stargazers_count": 5177,
+    "stargazers_count": 5176,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -6605,7 +6634,7 @@
       "kafka",
       "kafka-client"
     ],
-    "stargazers_count": 12525,
+    "stargazers_count": 12524,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -6626,7 +6655,7 @@
       "gpu",
       "nvidia-docker"
     ],
-    "stargazers_count": 17649,
+    "stargazers_count": 17644,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -6646,7 +6675,7 @@
       "jetpack-compose",
       "sample"
     ],
-    "stargazers_count": 23602,
+    "stargazers_count": 23603,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -6854,7 +6883,7 @@
       "tt-rss",
       "ttrss"
     ],
-    "stargazers_count": 2581,
+    "stargazers_count": 2580,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -6875,7 +6904,7 @@
       "orm",
       "sql"
     ],
-    "stargazers_count": 9304,
+    "stargazers_count": 9303,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -6898,7 +6927,7 @@
       "torrent",
       "torrent-client"
     ],
-    "stargazers_count": 42372,
+    "stargazers_count": 42395,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -6939,7 +6968,7 @@
       "jetpack-compose-tutorial",
       "kotlin"
     ],
-    "stargazers_count": 1152,
+    "stargazers_count": 1151,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7016,7 +7045,7 @@
       "mime-types",
       "validation"
     ],
-    "stargazers_count": 2303,
+    "stargazers_count": 2302,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7052,7 +7081,7 @@
       "vectors",
       "websockets"
     ],
-    "stargazers_count": 115976,
+    "stargazers_count": 115917,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7093,7 +7122,7 @@
       "mastering-digital-image-alchemy",
       "open-source-software"
     ],
-    "stargazers_count": 18062,
+    "stargazers_count": 18065,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7115,7 +7144,7 @@
       "vpn",
       "wireguard"
     ],
-    "stargazers_count": 11477,
+    "stargazers_count": 11483,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7151,7 +7180,7 @@
       "security",
       "security-tools"
     ],
-    "stargazers_count": 19234,
+    "stargazers_count": 19238,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7182,7 +7211,7 @@
       "reverse-proxy",
       "traefik"
     ],
-    "stargazers_count": 66088,
+    "stargazers_count": 66019,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7286,7 +7315,7 @@
     "homepage": "https://emby.media",
     "language": "C#",
     "topics": [],
-    "stargazers_count": 5045,
+    "stargazers_count": 5046,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7309,7 +7338,7 @@
       "rust",
       "vaultwarden"
     ],
-    "stargazers_count": 72441,
+    "stargazers_count": 72474,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7328,7 +7357,7 @@
       "android-library",
       "jetpack-compose"
     ],
-    "stargazers_count": 7860,
+    "stargazers_count": 7863,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7377,7 +7406,7 @@
     "homepage": "",
     "language": "C++",
     "topics": [],
-    "stargazers_count": 18401,
+    "stargazers_count": 18399,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7420,7 +7449,7 @@
       "oidc",
       "saml"
     ],
-    "stargazers_count": 38334,
+    "stargazers_count": 38346,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7436,7 +7465,7 @@
     "homepage": "https://t.me/psw_group",
     "language": "Lua",
     "topics": [],
-    "stargazers_count": 10066,
+    "stargazers_count": 10069,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7458,7 +7487,7 @@
       "java",
       "thumbnails"
     ],
-    "stargazers_count": 5427,
+    "stargazers_count": 5428,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7483,7 +7512,7 @@
       "shadowsocks",
       "x86"
     ],
-    "stargazers_count": 2782,
+    "stargazers_count": 2783,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7505,7 +7534,7 @@
       "r2s",
       "r4s"
     ],
-    "stargazers_count": 5500,
+    "stargazers_count": 5501,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7533,7 +7562,7 @@
       "slf4j",
       "wasm"
     ],
-    "stargazers_count": 3108,
+    "stargazers_count": 3107,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7555,7 +7584,7 @@
       "package-manager",
       "ruby"
     ],
-    "stargazers_count": 50562,
+    "stargazers_count": 50568,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7622,7 +7651,7 @@
       "sqlite",
       "sqlserver"
     ],
-    "stargazers_count": 52673,
+    "stargazers_count": 52676,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7694,7 +7723,7 @@
       "watch",
       "youtube-video"
     ],
-    "stargazers_count": 41335,
+    "stargazers_count": 41361,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7745,7 +7774,7 @@
       "orm",
       "web"
     ],
-    "stargazers_count": 40022,
+    "stargazers_count": 40025,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7761,7 +7790,7 @@
     "homepage": null,
     "language": "Go",
     "topics": [],
-    "stargazers_count": 30665,
+    "stargazers_count": 30657,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7782,7 +7811,7 @@
       "language",
       "programming-language"
     ],
-    "stargazers_count": 139515,
+    "stargazers_count": 139455,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7831,7 +7860,7 @@
       "mysql-driver",
       "sql"
     ],
-    "stargazers_count": 15294,
+    "stargazers_count": 15295,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7958,7 +7987,7 @@
       "k8s",
       "kubernetes"
     ],
-    "stargazers_count": 34751,
+    "stargazers_count": 34741,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -7985,7 +8014,7 @@
       "telegram-bots-api",
       "webhook"
     ],
-    "stargazers_count": 5572,
+    "stargazers_count": 5573,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -8016,7 +8045,7 @@
       "xdb-ipv4",
       "xdb-ipv6"
     ],
-    "stargazers_count": 20039,
+    "stargazers_count": 20042,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -8042,7 +8071,7 @@
       "source-han",
       "variable-fonts"
     ],
-    "stargazers_count": 9889,
+    "stargazers_count": 9892,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -8079,7 +8108,7 @@
       "tsdb",
       "victoriametrics"
     ],
-    "stargazers_count": 13571,
+    "stargazers_count": 13574,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -8199,7 +8228,7 @@
       "ui-blocks",
       "vercel-deployment"
     ],
-    "stargazers_count": 12181,
+    "stargazers_count": 12179,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -8269,7 +8298,7 @@
       "postgres",
       "prometheus"
     ],
-    "stargazers_count": 78599,
+    "stargazers_count": 78505,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -8289,7 +8318,7 @@
       "performance",
       "test"
     ],
-    "stargazers_count": 9628,
+    "stargazers_count": 9629,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -8380,7 +8409,7 @@
       "prometheus",
       "time-series"
     ],
-    "stargazers_count": 68517,
+    "stargazers_count": 68409,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -8427,7 +8456,7 @@
       "tcc",
       "xa"
     ],
-    "stargazers_count": 26005,
+    "stargazers_count": 26003,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -8477,7 +8506,7 @@
       "kubernetes-cli",
       "kubernetes-clusters"
     ],
-    "stargazers_count": 35297,
+    "stargazers_count": 35279,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -8503,7 +8532,7 @@
       "snippets",
       "tweet"
     ],
-    "stargazers_count": 36163,
+    "stargazers_count": 36165,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -8629,7 +8658,7 @@
       "react",
       "readme"
     ],
-    "stargazers_count": 24506,
+    "stargazers_count": 24504,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -8668,7 +8697,7 @@
       "coroutines",
       "kotlin"
     ],
-    "stargazers_count": 13820,
+    "stargazers_count": 13821,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -8731,7 +8760,7 @@
       "typescript",
       "visual-studio-code"
     ],
-    "stargazers_count": 195607,
+    "stargazers_count": 195521,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -8868,7 +8897,7 @@
       "sql-editor",
       "superset"
     ],
-    "stargazers_count": 75884,
+    "stargazers_count": 75899,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -8893,7 +8922,7 @@
       "prometheus",
       "prometheus-exporter"
     ],
-    "stargazers_count": 3335,
+    "stargazers_count": 3334,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -8914,7 +8943,7 @@
       "sd-cards",
       "usb-drives"
     ],
-    "stargazers_count": 34861,
+    "stargazers_count": 34866,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -8935,7 +8964,7 @@
       "graphics",
       "javascript-applications"
     ],
-    "stargazers_count": 64384,
+    "stargazers_count": 64396,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -8958,7 +8987,7 @@
       "switch-hosts",
       "switchhosts"
     ],
-    "stargazers_count": 27546,
+    "stargazers_count": 27550,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -8982,7 +9011,7 @@
       "golang",
       "hacktoberfest"
     ],
-    "stargazers_count": 6364,
+    "stargazers_count": 6365,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -9006,7 +9035,7 @@
       "router",
       "server"
     ],
-    "stargazers_count": 89778,
+    "stargazers_count": 89762,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -9026,7 +9055,7 @@
       "logging",
       "logrus"
     ],
-    "stargazers_count": 25776,
+    "stargazers_count": 25777,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -9062,7 +9091,7 @@
       "json",
       "json-parser"
     ],
-    "stargazers_count": 15587,
+    "stargazers_count": 15582,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -9084,7 +9113,7 @@
       "redis-client",
       "redis-cluster"
     ],
-    "stargazers_count": 22299,
+    "stargazers_count": 22301,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -9135,7 +9164,7 @@
       "spring",
       "spring-boot"
     ],
-    "stargazers_count": 81925,
+    "stargazers_count": 81903,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -9167,7 +9196,7 @@
     "homepage": null,
     "language": "Java",
     "topics": [],
-    "stargazers_count": 2702,
+    "stargazers_count": 2704,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -9219,7 +9248,7 @@
       "task",
       "xxl-job"
     ],
-    "stargazers_count": 30712,
+    "stargazers_count": 30710,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -9317,7 +9346,7 @@
     "homepage": "https://resp.app",
     "language": "C++",
     "topics": [],
-    "stargazers_count": 23209,
+    "stargazers_count": 23208,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -9398,7 +9427,7 @@
       "minecraft",
       "minecraft-launcher"
     ],
-    "stargazers_count": 11176,
+    "stargazers_count": 11186,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -9537,7 +9566,7 @@
       "progress-bar",
       "terminal"
     ],
-    "stargazers_count": 3727,
+    "stargazers_count": 3728,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -9553,7 +9582,7 @@
     "homepage": "",
     "language": "Go",
     "topics": [],
-    "stargazers_count": 23531,
+    "stargazers_count": 23533,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -9649,7 +9678,7 @@
       "vue",
       "weibo"
     ],
-    "stargazers_count": 27565,
+    "stargazers_count": 27567,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -9711,7 +9740,7 @@
       "tool",
       "util"
     ],
-    "stargazers_count": 30211,
+    "stargazers_count": 30210,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -9742,7 +9771,7 @@
       "web-performance",
       "zabbix"
     ],
-    "stargazers_count": 25042,
+    "stargazers_count": 25044,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -9763,7 +9792,7 @@
       "kafka",
       "scala"
     ],
-    "stargazers_count": 11911,
+    "stargazers_count": 11909,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -9825,7 +9854,7 @@
       "hacktoberfest",
       "vscode-extension"
     ],
-    "stargazers_count": 9520,
+    "stargazers_count": 9519,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -9872,7 +9901,7 @@
       "readme-stats",
       "serverless"
     ],
-    "stargazers_count": 79838,
+    "stargazers_count": 79840,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -9920,7 +9949,7 @@
       "sequence-diagram",
       "toc"
     ],
-    "stargazers_count": 14310,
+    "stargazers_count": 14306,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -9942,7 +9971,7 @@
       "helm",
       "kubernetes"
     ],
-    "stargazers_count": 30830,
+    "stargazers_count": 30825,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -9999,7 +10028,7 @@
       "wechat",
       "windows"
     ],
-    "stargazers_count": 18786,
+    "stargazers_count": 18788,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -10030,7 +10059,7 @@
       "stream-processing",
       "traces"
     ],
-    "stargazers_count": 8230,
+    "stargazers_count": 8236,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -10127,7 +10156,7 @@
       "kubernetes-dashboard",
       "kubernetes-ui"
     ],
-    "stargazers_count": 23234,
+    "stargazers_count": 23236,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -10206,7 +10235,7 @@
     "homepage": "",
     "language": "Go",
     "topics": [],
-    "stargazers_count": 15404,
+    "stargazers_count": 15402,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -10281,7 +10310,7 @@
       "zsh",
       "zsh-completions"
     ],
-    "stargazers_count": 7930,
+    "stargazers_count": 7933,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -10359,7 +10388,7 @@
       "posix-compliant-flags",
       "subcommands"
     ],
-    "stargazers_count": 45015,
+    "stargazers_count": 45012,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -10380,7 +10409,7 @@
       "windows",
       "winget"
     ],
-    "stargazers_count": 26699,
+    "stargazers_count": 26703,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -10419,7 +10448,7 @@
       "kubernetes",
       "kubernetes-clusters"
     ],
-    "stargazers_count": 20278,
+    "stargazers_count": 20267,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -10476,7 +10505,7 @@
     "homepage": null,
     "language": "Go",
     "topics": [],
-    "stargazers_count": 5473,
+    "stargazers_count": 5472,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -10565,7 +10594,7 @@
       "ssl",
       "tls"
     ],
-    "stargazers_count": 31691,
+    "stargazers_count": 31700,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -10587,7 +10616,7 @@
       "llvm",
       "objective-c"
     ],
-    "stargazers_count": 6966,
+    "stargazers_count": 6965,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -10629,7 +10658,7 @@
       "kotlin-android",
       "material-design"
     ],
-    "stargazers_count": 9717,
+    "stargazers_count": 9733,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -10708,7 +10737,7 @@
       "kotlin",
       "mirai"
     ],
-    "stargazers_count": 14754,
+    "stargazers_count": 14755,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -10786,7 +10815,7 @@
       "testing",
       "testing-tools"
     ],
-    "stargazers_count": 19343,
+    "stargazers_count": 19342,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -10821,7 +10850,7 @@
       "android",
       "shadowsocks"
     ],
-    "stargazers_count": 36887,
+    "stargazers_count": 36890,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -10837,7 +10866,7 @@
     "homepage": "",
     "language": "JavaScript",
     "topics": [],
-    "stargazers_count": 12268,
+    "stargazers_count": 12269,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -10859,7 +10888,7 @@
       "metadata",
       "tika"
     ],
-    "stargazers_count": 4187,
+    "stargazers_count": 4189,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -10887,7 +10916,7 @@
       "ktor",
       "library"
     ],
-    "stargazers_count": 10029,
+    "stargazers_count": 10026,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -10969,7 +10998,7 @@
       "file-sharing",
       "golang"
     ],
-    "stargazers_count": 29073,
+    "stargazers_count": 29075,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -10989,7 +11018,7 @@
       "server",
       "turn"
     ],
-    "stargazers_count": 14618,
+    "stargazers_count": 14620,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -11062,7 +11091,7 @@
       "typescript",
       "vue"
     ],
-    "stargazers_count": 59596,
+    "stargazers_count": 59601,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -11105,7 +11134,7 @@
       "evil",
       "huawei"
     ],
-    "stargazers_count": 9498,
+    "stargazers_count": 9497,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -11128,7 +11157,7 @@
       "oci-specification",
       "registry"
     ],
-    "stargazers_count": 10724,
+    "stargazers_count": 10725,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -11184,7 +11213,7 @@
       "open-source",
       "privacy"
     ],
-    "stargazers_count": 39244,
+    "stargazers_count": 39254,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -11224,7 +11253,7 @@
       "proxychains",
       "socks"
     ],
-    "stargazers_count": 10722,
+    "stargazers_count": 10723,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -11357,7 +11386,7 @@
       "ui-kit",
       "ui-library"
     ],
-    "stargazers_count": 30603,
+    "stargazers_count": 30601,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -11400,7 +11429,7 @@
       "webkit",
       "websocket"
     ],
-    "stargazers_count": 14011,
+    "stargazers_count": 14015,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -11495,7 +11524,7 @@
     "homepage": "",
     "language": "Python",
     "topics": [],
-    "stargazers_count": 33975,
+    "stargazers_count": 33972,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -11517,7 +11546,7 @@
       "python",
       "telegram"
     ],
-    "stargazers_count": 29646,
+    "stargazers_count": 29650,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -11644,7 +11673,7 @@
       "pi-hole",
       "web-app"
     ],
-    "stargazers_count": 11861,
+    "stargazers_count": 11865,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -11672,7 +11701,7 @@
       "raspberry-pi",
       "shell"
     ],
-    "stargazers_count": 62679,
+    "stargazers_count": 62691,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -11789,7 +11818,7 @@
       "halocms",
       "website-builder"
     ],
-    "stargazers_count": 40638,
+    "stargazers_count": 40650,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -11805,7 +11834,7 @@
     "homepage": "http://www.google.com/get/noto/help/cjk",
     "language": "Python",
     "topics": [],
-    "stargazers_count": 4215,
+    "stargazers_count": 4218,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -11915,7 +11944,7 @@
     "homepage": "https://registry.hub.docker.com/u/konradkleine/docker-registry-frontend/",
     "language": "JavaScript",
     "topics": [],
-    "stargazers_count": 1684,
+    "stargazers_count": 1683,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -11953,7 +11982,7 @@
       "rss",
       "rsshub"
     ],
-    "stargazers_count": 7450,
+    "stargazers_count": 7449,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -11988,7 +12017,7 @@
     "homepage": "https://grpc.io",
     "language": "C++",
     "topics": [],
-    "stargazers_count": 45503,
+    "stargazers_count": 45497,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -12068,7 +12097,7 @@
       "xrdb",
       "xresources"
     ],
-    "stargazers_count": 27355,
+    "stargazers_count": 27353,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -12155,7 +12184,7 @@
       "trace",
       "trouble-shooting"
     ],
-    "stargazers_count": 37653,
+    "stargazers_count": 37650,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -12207,7 +12236,7 @@
     "homepage": "http://www.ipip.net",
     "language": null,
     "topics": [],
-    "stargazers_count": 4085,
+    "stargazers_count": 4084,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -12239,7 +12268,7 @@
     "homepage": "",
     "language": "Java",
     "topics": [],
-    "stargazers_count": 2136,
+    "stargazers_count": 2137,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -12274,7 +12303,7 @@
     "homepage": null,
     "language": "Java",
     "topics": [],
-    "stargazers_count": 4051,
+    "stargazers_count": 4054,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -12363,7 +12392,7 @@
     "homepage": "https://github.com/996icu/996.ICU",
     "language": null,
     "topics": [],
-    "stargazers_count": 10046,
+    "stargazers_count": 10045,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -12422,7 +12451,7 @@
       "msbuild",
       "visual-studio"
     ],
-    "stargazers_count": 5562,
+    "stargazers_count": 5563,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -12450,7 +12479,7 @@
       "windows-terminal",
       "wsl"
     ],
-    "stargazers_count": 105639,
+    "stargazers_count": 105641,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -12484,7 +12513,7 @@
     "homepage": "",
     "language": "Python",
     "topics": [],
-    "stargazers_count": 33484,
+    "stargazers_count": 33483,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -12512,7 +12541,7 @@
       "vue",
       "weibo-image"
     ],
-    "stargazers_count": 2691,
+    "stargazers_count": 2690,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -12598,7 +12627,7 @@
       "riru-module",
       "xposed-module"
     ],
-    "stargazers_count": 4625,
+    "stargazers_count": 4622,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -12686,7 +12715,7 @@
       "telegram",
       "telegram-bot"
     ],
-    "stargazers_count": 1975,
+    "stargazers_count": 1974,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -12722,7 +12751,7 @@
       "material-components",
       "material-design"
     ],
-    "stargazers_count": 17506,
+    "stargazers_count": 17507,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -12742,7 +12771,7 @@
       "cnn",
       "face-detection"
     ],
-    "stargazers_count": 12839,
+    "stargazers_count": 12840,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -12825,7 +12854,7 @@
     "homepage": "https://996.icu",
     "language": null,
     "topics": [],
-    "stargazers_count": 277232,
+    "stargazers_count": 277229,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -12867,7 +12896,7 @@
       "android",
       "markdown"
     ],
-    "stargazers_count": 3427,
+    "stargazers_count": 3428,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -13077,7 +13106,7 @@
       "windows-11",
       "xaml"
     ],
-    "stargazers_count": 31100,
+    "stargazers_count": 31099,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -13135,7 +13164,7 @@
       "nextcloud",
       "open-source"
     ],
-    "stargazers_count": 7443,
+    "stargazers_count": 7444,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -13213,7 +13242,7 @@
       "sync",
       "webdav"
     ],
-    "stargazers_count": 61705,
+    "stargazers_count": 61718,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -13337,7 +13366,7 @@
       "office365",
       "visio"
     ],
-    "stargazers_count": 14906,
+    "stargazers_count": 14909,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -13382,7 +13411,7 @@
       "nukkit",
       "pocket-edition"
     ],
-    "stargazers_count": 1358,
+    "stargazers_count": 1359,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -13424,7 +13453,7 @@
     "homepage": "http://google.github.io/fonts/",
     "language": "HTML",
     "topics": [],
-    "stargazers_count": 20885,
+    "stargazers_count": 20888,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -13525,7 +13554,7 @@
       "terminal",
       "terminal-emulators"
     ],
-    "stargazers_count": 44730,
+    "stargazers_count": 44729,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -13548,7 +13577,7 @@
       "tools",
       "zsh"
     ],
-    "stargazers_count": 13391,
+    "stargazers_count": 13390,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -13580,7 +13609,7 @@
       "zsh",
       "zsh-configuration"
     ],
-    "stargazers_count": 191234,
+    "stargazers_count": 191157,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -13730,7 +13759,7 @@
     "homepage": "",
     "language": "Kotlin",
     "topics": [],
-    "stargazers_count": 36174,
+    "stargazers_count": 36323,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -13781,7 +13810,7 @@
       "shell",
       "statusline"
     ],
-    "stargazers_count": 65455,
+    "stargazers_count": 65458,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -13797,7 +13826,7 @@
     "homepage": "",
     "language": "C#",
     "topics": [],
-    "stargazers_count": 9596,
+    "stargazers_count": 9595,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -13879,7 +13908,7 @@
       "windows",
       "zero-configuration"
     ],
-    "stargazers_count": 15214,
+    "stargazers_count": 15213,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -13903,7 +13932,7 @@
       "launcher",
       "launcher3"
     ],
-    "stargazers_count": 14139,
+    "stargazers_count": 14151,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -13981,7 +14010,7 @@
       "youtube",
       "zhihu"
     ],
-    "stargazers_count": 47648,
+    "stargazers_count": 47653,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -14006,7 +14035,7 @@
       "python-3",
       "tunnel-bot"
     ],
-    "stargazers_count": 2935,
+    "stargazers_count": 2933,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -14173,7 +14202,7 @@
       "gradle",
       "kotlin"
     ],
-    "stargazers_count": 3667,
+    "stargazers_count": 3668,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -14255,7 +14284,7 @@
       "android",
       "kotlin"
     ],
-    "stargazers_count": 15749,
+    "stargazers_count": 15751,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -14324,7 +14353,7 @@
       "sentry",
       "tag-production"
     ],
-    "stargazers_count": 45978,
+    "stargazers_count": 45981,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -14346,7 +14375,7 @@
       "repo-type-main",
       "sourcegraph"
     ],
-    "stargazers_count": 10271,
+    "stargazers_count": 10270,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -14398,7 +14427,7 @@
       "nextcloud",
       "snap"
     ],
-    "stargazers_count": 1842,
+    "stargazers_count": 1841,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -14414,7 +14443,7 @@
     "homepage": "",
     "language": "Shell",
     "topics": [],
-    "stargazers_count": 1063,
+    "stargazers_count": 1062,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -14507,7 +14536,7 @@
       "jwt-token",
       "jwt-tokens"
     ],
-    "stargazers_count": 11149,
+    "stargazers_count": 11150,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -14548,7 +14577,7 @@
       "rpc",
       "serialization"
     ],
-    "stargazers_count": 72223,
+    "stargazers_count": 72224,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -14580,7 +14609,7 @@
     "homepage": null,
     "language": null,
     "topics": [],
-    "stargazers_count": 126,
+    "stargazers_count": 125,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -14635,7 +14664,7 @@
       "minecraft",
       "mod"
     ],
-    "stargazers_count": 7889,
+    "stargazers_count": 7890,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -14751,7 +14780,7 @@
     "topics": [
       "android"
     ],
-    "stargazers_count": 4031,
+    "stargazers_count": 4034,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -14769,7 +14798,7 @@
     "topics": [
       "ms-dos"
     ],
-    "stargazers_count": 32251,
+    "stargazers_count": 32250,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -14790,7 +14819,7 @@
       "python-script",
       "speedtest"
     ],
-    "stargazers_count": 14027,
+    "stargazers_count": 14026,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -14881,7 +14910,7 @@
       "werkzeug",
       "wsgi"
     ],
-    "stargazers_count": 74702,
+    "stargazers_count": 74616,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -14903,7 +14932,7 @@
       "telegram-bot",
       "telegram-bot-api"
     ],
-    "stargazers_count": 8804,
+    "stargazers_count": 8805,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -15060,7 +15089,7 @@
     "topics": [
       "telegram"
     ],
-    "stargazers_count": 30627,
+    "stargazers_count": 30640,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -15110,7 +15139,7 @@
       "animation",
       "lottie"
     ],
-    "stargazers_count": 35796,
+    "stargazers_count": 35797,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -15164,7 +15193,7 @@
       "multiplatform",
       "wasm"
     ],
-    "stargazers_count": 4528,
+    "stargazers_count": 4529,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -15199,7 +15228,7 @@
     "homepage": "",
     "language": "Kotlin",
     "topics": [],
-    "stargazers_count": 64713,
+    "stargazers_count": 64734,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -15259,7 +15288,7 @@
       "non-root",
       "xposed"
     ],
-    "stargazers_count": 16101,
+    "stargazers_count": 16108,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -15280,7 +15309,7 @@
       "plugin",
       "plugin-manager"
     ],
-    "stargazers_count": 11162,
+    "stargazers_count": 11163,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -15349,7 +15378,7 @@
     "homepage": "",
     "language": "Java",
     "topics": [],
-    "stargazers_count": 3016,
+    "stargazers_count": 3015,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -15374,7 +15403,7 @@
       "pulltorefresh",
       "refreshlayout"
     ],
-    "stargazers_count": 25073,
+    "stargazers_count": 25072,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -15411,7 +15440,7 @@
       "responsive",
       "vanilla-js"
     ],
-    "stargazers_count": 45721,
+    "stargazers_count": 45722,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -15568,7 +15597,7 @@
       "android-library",
       "video-selector"
     ],
-    "stargazers_count": 12485,
+    "stargazers_count": 12484,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -15592,7 +15621,7 @@
       "spinkit",
       "spinner"
     ],
-    "stargazers_count": 8616,
+    "stargazers_count": 8615,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -15627,7 +15656,7 @@
     "homepage": "",
     "language": "Python",
     "topics": [],
-    "stargazers_count": 3826,
+    "stargazers_count": 3825,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -15643,7 +15672,7 @@
     "homepage": "",
     "language": "Java",
     "topics": [],
-    "stargazers_count": 13156,
+    "stargazers_count": 13157,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -15666,7 +15695,7 @@
       "letsencrypt",
       "python"
     ],
-    "stargazers_count": 33379,
+    "stargazers_count": 33382,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -15726,7 +15755,7 @@
     "homepage": "http://zbar.sourceforge.net/",
     "language": "C",
     "topics": [],
-    "stargazers_count": 2539,
+    "stargazers_count": 2540,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -15784,7 +15813,7 @@
       "hacktoberfest",
       "shell"
     ],
-    "stargazers_count": 64713,
+    "stargazers_count": 64730,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -15836,7 +15865,7 @@
       "upc",
       "zxing"
     ],
-    "stargazers_count": 34388,
+    "stargazers_count": 34394,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -15935,7 +15964,7 @@
       "onlinejudge",
       "python"
     ],
-    "stargazers_count": 6558,
+    "stargazers_count": 6557,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -15984,7 +16013,7 @@
       "laravel",
       "php"
     ],
-    "stargazers_count": 85504,
+    "stargazers_count": 85429,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -16018,7 +16047,7 @@
     "homepage": null,
     "language": "C++",
     "topics": [],
-    "stargazers_count": 47299,
+    "stargazers_count": 47319,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -16074,7 +16103,7 @@
       "self-hosted",
       "vue"
     ],
-    "stargazers_count": 35814,
+    "stargazers_count": 35813,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -16111,7 +16140,7 @@
       "toast",
       "utils"
     ],
-    "stargazers_count": 33583,
+    "stargazers_count": 33585,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -16268,7 +16297,7 @@
       "desktop-app",
       "music-player"
     ],
-    "stargazers_count": 11465,
+    "stargazers_count": 11468,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -16346,7 +16375,7 @@
       "video",
       "webm"
     ],
-    "stargazers_count": 69223,
+    "stargazers_count": 69293,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -16406,7 +16435,7 @@
       "dokka",
       "kotlin"
     ],
-    "stargazers_count": 3819,
+    "stargazers_count": 3820,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -16521,7 +16550,7 @@
     "homepage": null,
     "language": null,
     "topics": [],
-    "stargazers_count": 5971,
+    "stargazers_count": 5970,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -16563,7 +16592,7 @@
       "indie",
       "indie-developer"
     ],
-    "stargazers_count": 62669,
+    "stargazers_count": 62680,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -16631,7 +16660,7 @@
       "web-framework",
       "windows"
     ],
-    "stargazers_count": 181642,
+    "stargazers_count": 181594,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -16748,7 +16777,7 @@
     "homepage": "https://digimezzo.github.io",
     "language": "C#",
     "topics": [],
-    "stargazers_count": 2058,
+    "stargazers_count": 2057,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -16794,7 +16823,7 @@
       "skin-support",
       "theme"
     ],
-    "stargazers_count": 6498,
+    "stargazers_count": 6497,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -16871,7 +16900,7 @@
       "java",
       "kotlin"
     ],
-    "stargazers_count": 47135,
+    "stargazers_count": 47134,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -16890,7 +16919,7 @@
       "android",
       "java"
     ],
-    "stargazers_count": 43941,
+    "stargazers_count": 43943,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -16913,7 +16942,7 @@
       "ttf-fonts",
       "variable-fonts"
     ],
-    "stargazers_count": 20468,
+    "stargazers_count": 20470,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -16939,7 +16968,7 @@
       "source-han",
       "variable-fonts"
     ],
-    "stargazers_count": 17577,
+    "stargazers_count": 17582,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -17100,7 +17129,7 @@
       "kotlin",
       "kotlin-extensions"
     ],
-    "stargazers_count": 7401,
+    "stargazers_count": 7402,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -17116,7 +17145,7 @@
     "homepage": null,
     "language": "C",
     "topics": [],
-    "stargazers_count": 496,
+    "stargazers_count": 495,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -17157,7 +17186,7 @@
       "rpc",
       "sftp"
     ],
-    "stargazers_count": 43787,
+    "stargazers_count": 43796,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -17318,7 +17347,7 @@
     "homepage": "",
     "language": "Java",
     "topics": [],
-    "stargazers_count": 3907,
+    "stargazers_count": 3906,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -17405,7 +17434,7 @@
       "search-engine",
       "visual-search"
     ],
-    "stargazers_count": 5051,
+    "stargazers_count": 5052,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -17425,7 +17454,7 @@
       "hexo-theme",
       "theme-next"
     ],
-    "stargazers_count": 8197,
+    "stargazers_count": 8196,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -17445,7 +17474,7 @@
       "hexo-theme",
       "theme-next"
     ],
-    "stargazers_count": 15741,
+    "stargazers_count": 15740,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -17464,7 +17493,7 @@
       "android",
       "xposed"
     ],
-    "stargazers_count": 7716,
+    "stargazers_count": 7718,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -17667,7 +17696,7 @@
       "android",
       "open-source-project"
     ],
-    "stargazers_count": 31813,
+    "stargazers_count": 31815,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -17750,7 +17779,7 @@
       "tls-certificate",
       "zerossl"
     ],
-    "stargazers_count": 48041,
+    "stargazers_count": 48046,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -17848,7 +17877,7 @@
       "rotation",
       "scale"
     ],
-    "stargazers_count": 12075,
+    "stargazers_count": 12076,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -18040,7 +18069,7 @@
       "openwrt-package",
       "openwrt-zh-cn"
     ],
-    "stargazers_count": 31621,
+    "stargazers_count": 31617,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -18056,7 +18085,7 @@
     "homepage": "",
     "language": "Java",
     "topics": [],
-    "stargazers_count": 19878,
+    "stargazers_count": 19877,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -18084,7 +18113,7 @@
       "windows",
       "windows-10"
     ],
-    "stargazers_count": 21150,
+    "stargazers_count": 21166,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -18148,7 +18177,7 @@
     "homepage": null,
     "language": "Python",
     "topics": [],
-    "stargazers_count": 4767,
+    "stargazers_count": 4768,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -18281,7 +18310,7 @@
     "homepage": "https://bumptech.github.io/glide/",
     "language": "Java",
     "topics": [],
-    "stargazers_count": 34990,
+    "stargazers_count": 34989,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -18380,7 +18409,7 @@
       "hooks",
       "windows"
     ],
-    "stargazers_count": 1359,
+    "stargazers_count": 1360,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -18453,7 +18482,7 @@
       "gif",
       "hacktoberfest"
     ],
-    "stargazers_count": 9641,
+    "stargazers_count": 9642,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -18485,7 +18514,7 @@
     "homepage": null,
     "language": "Java",
     "topics": [],
-    "stargazers_count": 10821,
+    "stargazers_count": 10820,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -18653,7 +18682,7 @@
       "telegram-desktop",
       "telegram-solution"
     ],
-    "stargazers_count": 33859,
+    "stargazers_count": 33872,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -18717,7 +18746,7 @@
     "homepage": null,
     "language": "CSS",
     "topics": [],
-    "stargazers_count": 8227,
+    "stargazers_count": 8226,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -18740,7 +18769,7 @@
       "static-site-generator",
       "typescript"
     ],
-    "stargazers_count": 41791,
+    "stargazers_count": 41790,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -18796,7 +18825,7 @@
       "sprites",
       "web"
     ],
-    "stargazers_count": 54473,
+    "stargazers_count": 54483,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -18834,7 +18863,7 @@
       "china",
       "gfw"
     ],
-    "stargazers_count": 25789,
+    "stargazers_count": 25793,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -18855,7 +18884,7 @@
       "qt5",
       "shadowsocks"
     ],
-    "stargazers_count": 7904,
+    "stargazers_count": 7902,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -18875,7 +18904,7 @@
       "proxy",
       "shadowsocks"
     ],
-    "stargazers_count": 59467,
+    "stargazers_count": 59464,
     "ai_tag": {
       "group": "",
       "tags": null,
@@ -18936,7 +18965,7 @@
       "monitor",
       "windows"
     ],
-    "stargazers_count": 11550,
+    "stargazers_count": 11562,
     "ai_tag": {
       "group": "",
       "tags": null,
