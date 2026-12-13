@@ -1,3 +1,9 @@
+### [team-ide/go-driver](https://github.com/team-ide/go-driver)
+- **Description:** Go数据库驱动
+
+### [xtool-org/xtool](https://github.com/xtool-org/xtool)
+- **Description:** Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.
+
 ### [anshpay/simbox](https://github.com/anshpay/simbox)
 - **Description:** Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.
 
@@ -6,9 +12,6 @@
 
 ### [EchoSixHIYA/WebSpeak-client-for-TeamSpeak](https://github.com/EchoSixHIYA/WebSpeak-client-for-TeamSpeak)
 - **Description:** A self-hosted TeamSpeak web client and browser gateway. Join TeamSpeak 3/6 voice channels directly from your browser — no TeamSpeak client required.
-
-### [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)
-- **Description:** Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.
 
 ### [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool)
 - **Description:** ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。
@@ -43,20 +46,6 @@
 ### [onlymash/IsekaiPlayer](https://github.com/onlymash/IsekaiPlayer)
 - **Description:** Sovereign above myriad realms; shatter every mortal cipher.
 
-### [XiaoDuoYa/codex-with-chatgpt](https://github.com/XiaoDuoYa/codex-with-chatgpt)
-- **Description:** ChatGPT thinks. Codex works. Use ChatGPT as the planning brain while keeping the Codex harness.
-
-### [herdrdev/herdr](https://github.com/herdrdev/herdr)
-- **Description:** the runtime your coding agents live on
-
-### [Rahularya01/pi-antigravity](https://github.com/Rahularya01/pi-antigravity)
-
-### [cpamp-hq/cpamp](https://github.com/cpamp-hq/cpamp)
-- **Description:** A self-hosted CPA / CLIProxyAPI management panel and AI gateway observability dashboard for requests, usage, cost, quota, failures, and account health.
-
-### [iebb/mithka](https://github.com/iebb/mithka)
-- **Description:** A Telegram client, but déjà vu
-
 ### [metowolf/vCards](https://github.com/metowolf/vCards)
 - **Description:** 📡️ vCards 中国黄页 - 优化 iOS/Android 来电、信息界面体验
 
@@ -66,25 +55,14 @@
 ### [compose-miuix-ui/miuix](https://github.com/compose-miuix-ui/miuix)
 - **Description:** A UI library for Compose Multiplatform
 
-### [router-for-me/EasyCLIProxyAPI](https://github.com/router-for-me/EasyCLIProxyAPI)
-- **Description:** A desktop GUI for CLIProxyAPI and a tool for automatically configuring popular AI agents.
-
 ### [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI)
 - **Description:** Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API
-
-### [team-ide/go-driver](https://github.com/team-ide/go-driver)
-- **Description:** Go数据库驱动
 
 ### [t8y2/dbx](https://github.com/t8y2/dbx)
 - **Description:** lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。
 
 ### [klboke/kkRepo](https://github.com/klboke/kkRepo)
 - **Description:** kkRepo is a Nexus-compatible, self-hosted artifact repository for Maven, npm, PyPI, Go, Helm, NuGet, Cargo/Rust, Dart/Pub, Docker/OCI, RubyGems, and Yum artifacts. It supports one-click migration from Nexus to kkRepo.
-
-### [pshenok/server-survival](https://github.com/pshenok/server-survival)
-- **Description:** Tower defense game that teaches cloud architecture. Build infrastructure, survive traffic, learn scaling.
-
-### [windrlee/codex-touchbar-usage](https://github.com/windrlee/codex-touchbar-usage)
 
 ### [itzg/docker-minecraft-server](https://github.com/itzg/docker-minecraft-server)
 - **Description:** Docker image that provides a Minecraft Server for Java Edition that automatically installs/upgrades versions, modloaders, modpacks and more at startup
@@ -94,9 +72,6 @@
 
 ### [mengxi-ream/read-frog](https://github.com/mengxi-ream/read-frog)
 - **Description:** 🐸 Read Frog - Open-source AI language learning & flashcards, an Immersive Translate alternative | 🐸 陪读蛙 - 开源 AI 语言学习与闪词卡，沉浸式翻译替代
-
-### [nginxinc/nginx-go-crossplane](https://github.com/nginxinc/nginx-go-crossplane)
-- **Description:** A library for working with NGINX configs in Go 
 
 ### [pangongzi/phone](https://github.com/pangongzi/phone)
 - **Description:** phone.dat Mobile Number Location Database, Data Updated: 2025.02.14 | 手机号码归属地库 | 更新时间：2025年02月
@@ -119,9 +94,6 @@
 ### [kite-org/kite](https://github.com/kite-org/kite)
 - **Description:** 🪁 A lightweight, modern Kubernetes dashboard. All your clusters. One workspace.
 
-### [eryajf/kite-desktop](https://github.com/eryajf/kite-desktop)
-- **Description:** kite-desktop，一个基于 Wails v3 打造、面向桌面端的 K8S 多集群管理工具 🪁
-
 ### [ChatLab/ChatLab](https://github.com/ChatLab/ChatLab)
 - **Description:** Local-first chat history analyzer with AI. | 本地优先的 AI 聊天记录分析工具
 
@@ -130,11 +102,6 @@
 
 ### [mi0e/BiliBiliDropsMiner](https://github.com/mi0e/BiliBiliDropsMiner)
 - **Description:** B站直播掉宝助手，支持多线程加速。Track and automate Bilibili livestream drops (similar to Twitch Drops) with WebUI & Docker support
-
-### [owu/wsl-dashboard](https://github.com/owu/wsl-dashboard)
-- **Description:** A GUI manager for WSL featuring a modern UI — a lightweight, low‑memory, high‑performance dashboard to manage WSL instances.  Install, list, start, stop, unregister, and configure your WSL distros​ from one place.
-
-### [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills)
 
 ### [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)
 - **Description:** Browser automation CLI for AI agents
@@ -150,9 +117,6 @@
 
 ### [thedjchi/Shizuku](https://github.com/thedjchi/Shizuku)
 - **Description:** Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.
-
-### [icerockdev/moko-permissions](https://github.com/icerockdev/moko-permissions)
-- **Description:** Runtime permissions controls for mobile (android & ios) Kotlin Multiplatform development
 
 ### [obra/superpowers](https://github.com/obra/superpowers)
 - **Description:** An agentic skills framework & software development methodology that works.
@@ -181,9 +145,6 @@
 ### [goauthentik/authentik](https://github.com/goauthentik/authentik)
 - **Description:** The authentication glue you need.
 
-### [EsotericSoftware/kryo](https://github.com/EsotericSoftware/kryo)
-- **Description:** Java binary serialization and cloning: fast, efficient, automatic
-
 ### [tw93/Mole](https://github.com/tw93/Mole)
 - **Description:** 🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.
 
@@ -198,12 +159,6 @@
 
 ### [Guovin/iptv-api](https://github.com/Guovin/iptv-api)
 - **Description:** ⚡️ IPTV直播源自动更新工具：自动采集、校验、测速并生成可播放结果，支持 M3U/TXT/API 输出、自定义频道、IPv4/IPv6、Docker、GitHub Actions、CLI 与 GUI 多端部署
-
-### [skydoves/compose-stability-analyzer](https://github.com/skydoves/compose-stability-analyzer)
-- **Description:** 🦄 Real-time analysis of Jetpack Compose composable functions' stability directly within Android Studio and IntelliJ.
-
-### [stark81/VutronMusic](https://github.com/stark81/VutronMusic)
-- **Description:** 高颜值的第三方网易云播放器；通过自写插件可支持其他线上音乐服务；支持流媒体音乐，如navidrome、jellyfin、emby；支持本地音乐播放、离线歌单、逐字歌词、桌面歌词、Touch Bar歌词、Mac状态栏歌词显示、Linux-gnome与Linux-kde桌面状态栏歌词显示；支持降调降速，支持自定义主题等。支持 Windows / macOS / Linux :electron: 
 
 ### [moovweb/gvm](https://github.com/moovweb/gvm)
 - **Description:** Go Version Manager
@@ -252,15 +207,6 @@
 ### [WeChatPadPro/WeChatPadPro](https://github.com/WeChatPadPro/WeChatPadPro)
 - **Description:** WeChatPadPro 是基于 WeChat Pad 的高级微信管理工具
 
-### [JetBrains/mcp-jetbrains](https://github.com/JetBrains/mcp-jetbrains)
-- **Description:** A model context protocol server to work with JetBrains IDEs: IntelliJ, PyCharm, WebStorm, etc. Also, works with Android Studio
-
-### [MultiboxLabs/flow-browser](https://github.com/MultiboxLabs/flow-browser)
-- **Description:** A modern, privacy-focused browser with a minimalistic design.
-
-### [sparfenyuk/mcp-proxy](https://github.com/sparfenyuk/mcp-proxy)
-- **Description:** A bridge between Streamable HTTP and stdio MCP transports
-
 ### [Tencent-TDS/KuiklyUI](https://github.com/Tencent-TDS/KuiklyUI)
 - **Description:** A Kotlin Multiplatform UI framework from Tencent TDS — high-performance, one codebase for six platforms, with dynamic delivery.
 
@@ -269,15 +215,6 @@
 
 ### [Stream29/ProxyAsLocalModel](https://github.com/Stream29/ProxyAsLocalModel)
 - **Description:** Proxy remote LLM API as Ollama and LM Studio, for using them in JetBrains AI Assistant
-
-### [zcaceres/markdownify-mcp](https://github.com/zcaceres/markdownify-mcp)
-- **Description:** A Model Context Protocol server for converting almost anything to Markdown
-
-### [executeautomation/mcp-playwright](https://github.com/executeautomation/mcp-playwright)
-- **Description:** Playwright Model Context Protocol Server - Tool to automate Browsers and APIs in Claude Desktop, Cline, Cursor IDE and More 🔌
-
-### [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)
-- **Description:** A collection of MCP servers.
 
 ### [youzan/vant-weapp](https://github.com/youzan/vant-weapp)
 - **Description:** 轻量、可靠的小程序 UI 组件库
@@ -309,12 +246,6 @@
 ### [dromara/carbon](https://github.com/dromara/carbon)
 - **Description:** A simple, semantic and developer-friendly  time  package for golang
 
-### [ha-china/hass-panel](https://github.com/ha-china/hass-panel)
-- **Description:** 史上最简单的 Home Assistant 控制面板，基于 React 开发 | 一键部署到 HAOS | 有手就能用 | 无需编程经验 | 开箱即用
-
-### [glorrian/cmake-gradle-plugin](https://github.com/glorrian/cmake-gradle-plugin)
-- **Description:** Gradle plugin for comfortable CMake build system using inside gradle builds
-
 ### [langgenius/dify](https://github.com/langgenius/dify)
 - **Description:** Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.
 
@@ -328,12 +259,6 @@
 - **Description:** Android Jetpack Compose Library that implements mathematically accurate Squircles/Superellipses to be used by composables and themes.
 
 ### [TreeOfSelf/CarpetSkyAdditions-Reborn](https://github.com/TreeOfSelf/CarpetSkyAdditions-Reborn)
-
-### [foamzou/ITraffic-monitor-for-mac](https://github.com/foamzou/ITraffic-monitor-for-mac)
-- **Description:** Monitor for displaying process traffic on Mac Status bar
-
-### [cmdparkour/vue-admin-box](https://github.com/cmdparkour/vue-admin-box)
-- **Description:** vue3,vite,element-plus中后台管理系统，集成四套基础模板，大量可利用组件，模板页面
 
 ### [TermoraDev/termora](https://github.com/TermoraDev/termora)
 - **Description:** Termora is a terminal emulator and SSH client for Windows, macOS and Linux.
@@ -362,26 +287,14 @@
 ### [vanniktech/gradle-maven-publish-plugin](https://github.com/vanniktech/gradle-maven-publish-plugin)
 - **Description:** A Gradle plugin that publishes your Android and Kotlin libraries, including sources and javadoc,  to Maven Central or any other Nexus instance.
 
-### [valinet/ExplorerPatcher](https://github.com/valinet/ExplorerPatcher)
-- **Description:** This project aims to enhance the working environment on Windows
-
-### [jsorrell/CarpetSkyAdditions](https://github.com/jsorrell/CarpetSkyAdditions)
-- **Description:** Empty world generation with new ways to obtain resources
-
 ### [Moriafly/SaltUI](https://github.com/Moriafly/SaltUI)
 - **Description:** A platform-aware UI toolkit for Compose Multiplatform, from components to native window integration.
-
-### [jordanbaird/Ice](https://github.com/jordanbaird/Ice)
-- **Description:** Powerful menu bar manager for macOS
 
 ### [compose-fluent/compose-fluent-ui](https://github.com/compose-fluent/compose-fluent-ui)
 - **Description:** Fluent Design UI library for Compose Multiplatform
 
 ### [cloudflare/serverless-registry](https://github.com/cloudflare/serverless-registry)
 - **Description:** A container registry backed by Workers and R2.
-
-### [taigrr/systemctl](https://github.com/taigrr/systemctl)
-- **Description:** Provides idiomatic systemctl bindings for go developers, in order to make it easier to write system tooling using golang.
 
 ### [timschneeb/awesome-shizuku](https://github.com/timschneeb/awesome-shizuku)
 - **Description:** Curated list of awesome Android apps making use of Shizuku
@@ -449,9 +362,6 @@
 ### [xiaoyaDev/xiaoya-alist](https://github.com/xiaoyaDev/xiaoya-alist)
 - **Description:** 小雅Alist的相关周边
 
-### [liuyiwuqing/halo-plugin-picture-bed](https://github.com/liuyiwuqing/halo-plugin-picture-bed)
-- **Description:** 图床插件
-
 ### [zero-peak/ZeroOmega](https://github.com/zero-peak/ZeroOmega)
 - **Description:** Manage and switch between multiple proxies quickly & easily.
 
@@ -472,12 +382,6 @@
 
 ### [pacjo/SmartspacerPlugins](https://github.com/pacjo/SmartspacerPlugins)
 - **Description:** Home of Generic Weather, Local Battery, Sleep as Android and more
-
-### [babstrap/babstrap_settings_screen](https://github.com/babstrap/babstrap_settings_screen)
-- **Description:** This project helps developers build clean, modern, and visually polished settings screens in Flutter.
-
-### [cfug/dio](https://github.com/cfug/dio)
-- **Description:** A powerful HTTP client for Dart and Flutter, which supports global settings, Interceptors, FormData, aborting and canceling a request, files uploading and downloading, requests timeout, custom adapters, etc.
 
 ### [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)
 - **Description:** #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere
@@ -520,9 +424,6 @@
 ### [json-path/JsonPath](https://github.com/json-path/JsonPath)
 - **Description:** Java JsonPath implementation
 
-### [grishka/NearDrop](https://github.com/grishka/NearDrop)
-- **Description:** An unofficial Google Nearby Share/Quick Share app for macOS
-
 ### [myoung34/docker-github-actions-runner](https://github.com/myoung34/docker-github-actions-runner)
 - **Description:** This will run the new self-hosted github actions runners with docker-in-docker
 
@@ -559,17 +460,11 @@
 ### [starcwang/easy_javadoc](https://github.com/starcwang/easy_javadoc)
 - **Description:** IntelliJ IDEA 插件，自动生成javadoc文档注释
 
-### [lkqm/apidocx](https://github.com/lkqm/apidocx)
-- **Description:** Generate API documents to any place: YApi, RAP2, Eolink, etc.
-
 ### [KieronQuinn/Smartspacer](https://github.com/KieronQuinn/Smartspacer)
 - **Description:** Smartspacer is a customisable widget for Android, but with a difference: It can upgrade the built in At a Glance on Pixels - without root!
 
 ### [JACOBSMILE/tmodloader1.4](https://github.com/JACOBSMILE/tmodloader1.4)
 - **Description:** An easy to configure Docker Image for tModLoader 1.4 servers.
-
-### [Mon-ius/Docker-Warp-Socks](https://github.com/Mon-ius/Docker-Warp-Socks)
-- **Description:** Connet to CloudFlare WARP, exposing `socks5` proxy all together.
 
 ### [containrrr/watchtower](https://github.com/containrrr/watchtower)
 - **Description:** A process for automating Docker container base image updates. 
@@ -586,9 +481,6 @@
 ### [patrickmn/go-cache](https://github.com/patrickmn/go-cache)
 - **Description:** An in-memory key:value store/cache (similar to Memcached) library for Go, suitable for single-machine applications.
 
-### [ChatGPTNextWeb/NextChat](https://github.com/ChatGPTNextWeb/NextChat)
-- **Description:** ✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows.
-
 ### [breezy-weather/breezy-weather](https://github.com/breezy-weather/breezy-weather)
 - **Description:** A feature-rich weather app with good visualizations and more than 50 sources.
 
@@ -597,9 +489,6 @@
 
 ### [dataease/dataease](https://github.com/dataease/dataease)
 - **Description:** 🔥 人人可用的开源 BI 工具，数据可视化神器。An open-source BI tool alternative to Tableau.
-
-### [raycast/script-commands](https://github.com/raycast/script-commands)
-- **Description:** Script Commands let you tailor Raycast to your needs. Think of them as little productivity boosts throughout your day.
 
 ### [bwmarrin/snowflake](https://github.com/bwmarrin/snowflake)
 - **Description:** A simple to use Go (golang) package to generate or parse Twitter snowflake IDs
@@ -613,9 +502,6 @@
 ### [liuchengyin01/LogbackDesensitization](https://github.com/liuchengyin01/LogbackDesensitization)
 - **Description:** Logback+Slf4j，基于SpringBoot实现日志脱敏
 
-### [hardhackerlabs/themes](https://github.com/hardhackerlabs/themes)
-- **Description:** 🧑🏾‍🚀 One Theme to Rule Them All 🌈
-
 ### [NateScarlet/holiday-cn](https://github.com/NateScarlet/holiday-cn)
 - **Description:** 📅🇨🇳中国法定节假日数据 自动每日抓取国务院公告
 
@@ -624,12 +510,6 @@
 
 ### [davincifans101/pinduoduo_backdoor_detailed_report](https://github.com/davincifans101/pinduoduo_backdoor_detailed_report)
 - **Description:** Maybe the most detailed analysis of pdd  backdoors
-
-### [guangzhengli/typora-ladder-theme](https://github.com/guangzhengli/typora-ladder-theme)
-- **Description:** A typora theme based on LXGW font and Tailwindcss typography 
-
-### [libAudioFlux/audioFlux](https://github.com/libAudioFlux/audioFlux)
-- **Description:** A library for audio and music analysis, feature extraction.
 
 ### [requarks/wiki](https://github.com/requarks/wiki)
 - **Description:** Wiki.js | Next Generation Open Source Wiki
@@ -645,12 +525,6 @@
 
 ### [davinci1010/pinduoduo_backdoor](https://github.com/davinci1010/pinduoduo_backdoor)
 - **Description:** 拼多多apk内嵌提权代码，及动态下发dex分析
-
-### [tbxark/ChatGPT-Telegram-Workers](https://github.com/tbxark/ChatGPT-Telegram-Workers)
-- **Description:** Easily deploy your Telegram ChatGPT bot on Cloudflare Workers (or Vercel, Docker...).
-
-### [FeatureProbe/FeatureProbe](https://github.com/FeatureProbe/FeatureProbe)
-- **Description:** FeatureProbe is an open source feature management service. 开源的高效可视化『特性』管理平台，提供特性开关、灰度发布、AB实验全功能。
 
 ### [orirawlings/persistent-cookiejar](https://github.com/orirawlings/persistent-cookiejar)
 - **Description:** cookiejar is a fork of net/http/cookiejar that allows serialisation of the stored cookies
@@ -670,9 +544,6 @@
 ### [termux/termux-app](https://github.com/termux/termux-app)
 - **Description:** Termux - a terminal emulator application for Android OS extendible by variety of packages.
 
-### [soxft/busuanzi](https://github.com/soxft/busuanzi)
-- **Description:** A simple website statistics analyzer
-
 ### [markusfisch/BinaryEye](https://github.com/markusfisch/BinaryEye)
 - **Description:** Yet another barcode scanner for Android
 
@@ -681,9 +552,6 @@
 
 ### [prometheus/client_golang](https://github.com/prometheus/client_golang)
 - **Description:** Prometheus instrumentation library for Go applications
-
-### [houbb/rate-limit](https://github.com/houbb/rate-limit)
-- **Description:** 🎃Rate limit for java.(java 渐进式限流工具框架，支持 spring springboot 字节码)
 
 ### [hashicorp/go-getter](https://github.com/hashicorp/go-getter)
 - **Description:** Package for downloading things from a string URL using a variety of protocols.
@@ -730,15 +598,6 @@
 ### [juanfont/headscale](https://github.com/juanfont/headscale)
 - **Description:** An open source, self-hosted implementation of the Tailscale control server
 
-### [prometheus-operator/kube-prometheus](https://github.com/prometheus-operator/kube-prometheus)
-- **Description:** Use Prometheus to monitor Kubernetes and applications running on Kubernetes
-
-### [ddddxxx/LyricsKit](https://github.com/ddddxxx/LyricsKit)
-- **Description:** Lyrics submodule for LyricsX
-
-### [clansty/Q2TG](https://github.com/clansty/Q2TG)
-- **Description:** QQ 与 Telegram 群相互转发的 bot
-
 ### [zhongyang219/MusicPlayer2](https://github.com/zhongyang219/MusicPlayer2)
 - **Description:** MusicPlayer2是一款功能强大的本地音乐播放软件，旨在为用户提供最佳的本地音乐播放体验。它支持歌词显示、歌词卡拉OK样式显示、歌词在线下载、歌词编辑、歌曲标签识别、专辑封面显示、专辑封面在线下载、频谱分析、音效设置、任务栏缩略图按钮、主题颜色、格式转换等功能，支持高度自定义的界面布局，支持多种播放内核（BASS和FFMpeg）。播放器支持大部分常见的音频格式。
 
@@ -763,9 +622,6 @@
 ### [skydoves/Orbital](https://github.com/skydoves/Orbital)
 - **Description:** 🪐 Jetpack Compose Multiplatform library that allows you to implement dynamic transition animations such as shared element transitions.
 
-### [liangkeshulizi/relativistic-ray-tracer](https://github.com/liangkeshulizi/relativistic-ray-tracer)
-- **Description:** An efficient relativistic ray tracer based on numpy.
-
 ### [tailscale/tailscale](https://github.com/tailscale/tailscale)
 - **Description:** The easiest, most secure way to use WireGuard and 2FA.
 
@@ -784,20 +640,11 @@
 ### [JetBrains/JetBrainsMono](https://github.com/JetBrains/JetBrainsMono)
 - **Description:** JetBrains Mono – the free and open-source typeface for developers
 
-### [mmcdole/gofeed](https://github.com/mmcdole/gofeed)
-- **Description:** Parse RSS, Atom and JSON feeds in Go
-
 ### [skx/rss2hook](https://github.com/skx/rss2hook)
 - **Description:** POST to webhook(s) when new feed-items appear.
 
 ### [syncthing/syncthing](https://github.com/syncthing/syncthing)
 - **Description:** Open Source Continuous File Synchronization
-
-### [ReadYouApp/ReadYou](https://github.com/ReadYouApp/ReadYou)
-- **Description:** An Android RSS reader presented in Material You style.
-
-### [badabing2005/PixelFlasher](https://github.com/badabing2005/PixelFlasher)
-- **Description:** Pixel™ phone flashing GUI utility with features.
 
 ### [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)
 - **Description:** A list of Free Software network services and web applications which can be hosted on your own servers
@@ -807,9 +654,6 @@
 
 ### [s3fs-fuse/s3fs-fuse](https://github.com/s3fs-fuse/s3fs-fuse)
 - **Description:** FUSE-based file system backed by Amazon S3
-
-### [valyala/fastjson](https://github.com/valyala/fastjson)
-- **Description:** Fast JSON parser and validator for Go. No custom structs, no code generation, no reflection
 
 ### [caddyserver/caddy](https://github.com/caddyserver/caddy)
 - **Description:** Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
@@ -997,9 +841,6 @@
 ### [nisrulz/app-privacy-policy-generator](https://github.com/nisrulz/app-privacy-policy-generator)
 - **Description:** Generate a customized Privacy Policy and Terms of Use document for your mobile apps
 
-### [chi-rei-den/ModBrowser](https://github.com/chi-rei-den/ModBrowser)
-- **Description:** A tModLoader mod browser mirror.
-
 ### [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe)
 - **Description:** A libre lightweight streaming front-end for Android.
 
@@ -1065,9 +906,6 @@
 
 ### [creativetimofficial/ui](https://github.com/creativetimofficial/ui)
 - **Description:** Open-source components, blocks, and AI agents designed to speed up your workflow. Import them seamlessly into your favorite tools through Registry and MCPs.
-
-### [hongling-dev/shop](https://github.com/hongling-dev/shop)
-- **Description:** a courriculum design project that database and network, which use SSM, Junit 4, HTML, CSS, JS(AJAX) and MySQL.
 
 ### [oracle/visualvm](https://github.com/oracle/visualvm)
 - **Description:** VisualVM is an All-in-One Java Troubleshooting Tool
@@ -1203,21 +1041,13 @@
 ### [arut/nginx-rtmp-module](https://github.com/arut/nginx-rtmp-module)
 - **Description:** NGINX-based Media Streaming Server
 
-### [perusio/nginx-auth-request-module](https://github.com/perusio/nginx-auth-request-module)
-- **Description:** A Nginx module that enables authorizations on sub-requests
-
 ### [winshining/nginx-http-flv-module](https://github.com/winshining/nginx-http-flv-module)
 - **Description:** A media streaming server based on nginx-rtmp-module. In addtion to the features nginx-rtmp-module provides, HTTP-FLV, GOP cache, VHosts (one IP for multi domain names) and JSON style statistics are supported now.
-
-### [YJBeetle/Workers-TGBot-ThrowIt](https://github.com/YJBeetle/Workers-TGBot-ThrowIt)
 
 ### [redis/RedisDesktopManager](https://github.com/redis/RedisDesktopManager)
 
 ### [luin/medis](https://github.com/luin/medis)
 - **Description:** 💻 Medis is a beautiful, easy-to-use Mac database management application for Redis.
-
-### [dcarney/rrregex](https://github.com/dcarney/rrregex)
-- **Description:** Realtime Ruby Regex
 
 ### [spring-projects/spring-framework](https://github.com/spring-projects/spring-framework)
 - **Description:** Spring Framework
@@ -1415,9 +1245,6 @@
 ### [probelabs/goreplay](https://github.com/probelabs/goreplay)
 - **Description:** GoReplay is an open-source tool for capturing and replaying live HTTP traffic into a test environment in order to continuously test your system with real data. It can be used to increase confidence in code deployments, configuration changes and infrastructure changes.
 
-### [ncovis/choropleth](https://github.com/ncovis/choropleth)
-- **Description:** Choropleth Map of the 2019 Novel Coronavirus Outbreak.
-
 ### [shadowsocks/shadowsocks-android](https://github.com/shadowsocks/shadowsocks-android)
 - **Description:** A shadowsocks client for Android
 
@@ -1502,9 +1329,6 @@
 ### [zsh-users/zsh-syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting)
 - **Description:** Fish shell like syntax highlighting for Zsh.
 
-### [tossp/lede-k3](https://github.com/tossp/lede-k3)
-- **Description:** Lean's lede source
-
 ### [YMFE/yapi](https://github.com/YMFE/yapi)
 - **Description:** YApi 是一个可本地部署的、打通前后端及QA的、可视化的接口管理平台
 
@@ -1525,29 +1349,17 @@
 
 ### [TheMuppets/manifests](https://github.com/TheMuppets/manifests)
 
-### [AlexPhire/Pi-hole-Chinese](https://github.com/AlexPhire/Pi-hole-Chinese)
-- **Description:** Pi-hole 中文汉化版
-
 ### [twitter-archive/snowflake](https://github.com/twitter-archive/snowflake)
 - **Description:** Snowflake is a network service for generating unique ID numbers at high scale with some simple guarantees.
 
 ### [JeremyLiao/LiveEventBus](https://github.com/JeremyLiao/LiveEventBus)
 - **Description:** :mailbox_with_mail:EventBus for Android，消息总线，基于LiveData，具有生命周期感知能力，支持Sticky，支持AndroidX，支持跨进程，支持跨APP
 
-### [pi-hole/docker-pi-hole](https://github.com/pi-hole/docker-pi-hole)
-- **Description:** The official Pi-hole Docker image from pi-hole.net
-
-### [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole)
-- **Description:** A black hole for Internet advertisements
-
 ### [FasterXML/jackson-core](https://github.com/FasterXML/jackson-core)
 - **Description:** Core part of Jackson that defines Streaming API as well as basic shared abstractions
 
 ### [ittianyu/relight](https://github.com/ittianyu/relight)
 - **Description:** A light MVVM framework for Android. 一个轻量级的安卓MVVM框架
-
-### [ittianyu/MVVM](https://github.com/ittianyu/MVVM)
-- **Description:** 《安卓-深入浅出MVVM教程》 附带的案例。本系列已废弃，如对MVVM有需求，可看我的新开源项目 relight
 
 ### [google/live-transcribe-speech-engine](https://github.com/google/live-transcribe-speech-engine)
 - **Description:** Live Transcribe is an Android application that provides real-time captioning for people who are deaf or hard of hearing. This repository contains the Android client libraries for communicating with Google's Cloud Speech API that are used in Live Transcribe.
@@ -1599,12 +1411,6 @@
 ### [AdoptOpenJDK/homebrew-openjdk](https://github.com/AdoptOpenJDK/homebrew-openjdk)
 - **Description:** AdoptOpenJDK HomeBrew Tap
 
-### [Urinx/Iconista](https://github.com/Urinx/Iconista)
-- **Description:** Mac OS X 主题美化工具
-
-### [dyc87112/SpringBoot-Learning](https://github.com/dyc87112/SpringBoot-Learning)
-- **Description:** 《Spring Boot基础教程》，2.x版本持续连载中！点击下方链接直达教程目录！
-
 ### [alibaba/arthas](https://github.com/alibaba/arthas)
 - **Description:** Alibaba Java Diagnostic Tool Arthas/Alibaba Java诊断利器Arthas
 
@@ -1621,9 +1427,6 @@
 
 ### [topjohnwu/libsu](https://github.com/topjohnwu/libsu)
 - **Description:** A complete solution for apps using root permissions
-
-### [ItsDeltin/Overwatch-Script-To-Workshop](https://github.com/ItsDeltin/Overwatch-Script-To-Workshop)
-- **Description:** Converts scripts to Overwatch workshops.
 
 ### [Aefyr/SAI](https://github.com/Aefyr/SAI)
 - **Description:** Android split APKs installer
@@ -1672,9 +1475,6 @@
 ### [alibaba/fastjson](https://github.com/alibaba/fastjson)
 - **Description:** FASTJSON 2.0.x has been released, faster and more secure, recommend you upgrade.
 
-### [eritpchy/FingerprintPay](https://github.com/eritpchy/FingerprintPay)
-- **Description:** 让微信、QQ、支付宝、淘宝、云闪付支持使用指纹支付
-
 ### [eritpchy/Fingerprint-pay-magisk-alipay](https://github.com/eritpchy/Fingerprint-pay-magisk-alipay)
 - **Description:** 支付宝指纹支付 (Fingerprint pay for Alipay)
 
@@ -1695,9 +1495,6 @@
 
 ### [ShiqiYu/libfacedetection](https://github.com/ShiqiYu/libfacedetection)
 - **Description:** An open source library for face detection in images. The face detection speed can reach 1000FPS. 
-
-### [fython/PackageTracker-KotlinServer](https://github.com/fython/PackageTracker-KotlinServer)
-- **Description:** [WIP] Package Tracker Push Server for Kotlin
 
 ### [fython-tools/DocUIProxy-Android](https://github.com/fython-tools/DocUIProxy-Android)
 - **Description:** Fake Camera App to proxy Documents UI Selector for WeChat and other apps
@@ -1825,9 +1622,6 @@
 
 ### [xenv/jinrishici-sdk-android](https://github.com/xenv/jinrishici-sdk-android)
 - **Description:** 今日诗词安卓 SDK
-
-### [ElderDrivers/EdXposed](https://github.com/ElderDrivers/EdXposed)
-- **Description:** Elder driver Xposed Framework.
 
 ### [fython/PackageTracker-NodeServer](https://github.com/fython/PackageTracker-NodeServer)
 - **Description:** Package Tracker (Node.js) Server for third-party api support and fcm push
@@ -2267,7 +2061,7 @@
 ### [ximsfei/Android-skin-support](https://github.com/ximsfei/Android-skin-support)
 - **Description:** Android-skin-support is an easy dynamic skin framework to use  for Android, Only one line of code to integrate it. Android 换肤框架, 极低的学习成本, 极好的用户体验. "一行"代码就可以实现换肤, 你值得拥有!!!
 
-### [burgessjp/ThemeSkinning](https://github.com/burgessjp/ThemeSkinning)
+### [HeyRocPeng/ThemeSkinning](https://github.com/HeyRocPeng/ThemeSkinning)
 - **Description:** A library can easy to change your app's theme for android 
 
 ### [fengjundev/Android-Skin-Loader](https://github.com/fengjundev/Android-Skin-Loader)
