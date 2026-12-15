@@ -1,3 +1,6 @@
+### [termlet/termlet](https://github.com/termlet/termlet)
+- **Description:** 轻巧的 SSH 终端，AI 也能安全上手 · The lightweight SSH client your AI can safely use
+
 ### [Crosis47/tmodloader](https://github.com/Crosis47/tmodloader)
 - **Description:** An easy to configure Docker Image for tModLoader servers.
 
@@ -11,7 +14,7 @@
 - **Description:** Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.
 
 ### [anshpay/simbox](https://github.com/anshpay/simbox)
-- **Description:** Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.
+- **Description:** Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
 
 ### [HSSkyBoy/bsb-mirror](https://github.com/HSSkyBoy/bsb-mirror)
 - **Description:** Tencent EdgeOne edge mirror proxy for BilibiliSponsorBlock
@@ -44,7 +47,7 @@
 - **Description:** Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
 ### [AChep/keyguard-app](https://github.com/AChep/keyguard-app)
-- **Description:** A password manager that supports Bitwarden platform and KeePass (KDBX) files. It autofills your logins, supports passkeys, works offline, and runs a Watchtower that finds leaked and reused passwords and other issues.
+- **Description:** Autofill passwords, sign in with passkeys, authenticate over SSH, and sign Git commits. Works with Bitwarden and KeePass. 
 
 ### [storytold/photocraft](https://github.com/storytold/photocraft)
 - **Description:** PhotoCraft: An open-source photo editor written from scratch in pure Rust
@@ -1330,7 +1333,7 @@
 - **Description:** (Deprecated) Magisk File Host
 
 ### [browserless/browserless](https://github.com/browserless/browserless)
-- **Description:** Deploy headless browsers in Docker. Run on our cloud or bring your own. Free for non-commercial uses.
+- **Description:** Self-hosted headless browsers in Docker for Puppeteer, Playwright and AI agents. Or use our cloud.
 
 ### [zsh-users/zsh-syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting)
 - **Description:** Fish shell like syntax highlighting for Zsh.
