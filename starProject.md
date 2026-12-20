@@ -1,3 +1,5 @@
+### [hronro/nativewarden](https://github.com/hronro/nativewarden)
+
 ### [termlet/termlet](https://github.com/termlet/termlet)
 - **Description:** 轻巧的 SSH 终端，AI 也能安全上手 · The lightweight SSH client your AI can safely use
 
@@ -1502,8 +1504,8 @@
 ### [material-components/material-components-android](https://github.com/material-components/material-components-android)
 - **Description:** [MAINTENANCE MODE] Modular and customizable Material Design UI components for Android
 
-### [ShiqiYu/libfacedetection](https://github.com/ShiqiYu/libfacedetection)
-- **Description:** An open source library for face detection in images. The face detection speed can reach 1000FPS. 
+### [ShiqiYu/YuNet](https://github.com/ShiqiYu/YuNet)
+- **Description:** Tiny, fast and accurate face detection for CPUs and edge devices. C/C++, Rust and ONNX. Formerly libfacedetection.
 
 ### [fython-tools/DocUIProxy-Android](https://github.com/fython-tools/DocUIProxy-Android)
 - **Description:** Fake Camera App to proxy Documents UI Selector for WeChat and other apps
