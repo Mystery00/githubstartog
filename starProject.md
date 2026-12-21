@@ -1,3 +1,6 @@
+### [jimmy-Smile-ltl/eg_ruishu](https://github.com/jimmy-Smile-ltl/eg_ruishu)
+- **Description:** 瑞数（RiverSecurity）WAF 逆向实战手册：12 个案例站点、40+ 子站、25+ 条可复现路线，覆盖 412/202、O/P Cookie、JSVMP、iv8/sdenv/nodenv 补环境、rs-reverse 纯算法、代理 IP 与 Cookie 绑定；含 Claude Code Skill。
+
 ### [hronro/nativewarden](https://github.com/hronro/nativewarden)
 
 ### [termlet/termlet](https://github.com/termlet/termlet)
