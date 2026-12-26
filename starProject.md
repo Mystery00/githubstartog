@@ -1,3 +1,6 @@
+### [beidouchangxi/BBLL-Revive](https://github.com/beidouchangxi/BBLL-Revive)
+- **Description:** A third-party Bilibili client for Android TV
+
 ### [jimmy-Smile-ltl/eg_ruishu](https://github.com/jimmy-Smile-ltl/eg_ruishu)
 - **Description:** 瑞数（RiverSecurity）WAF 逆向实战手册：12 个案例站点、40+ 子站、25+ 条可复现路线，覆盖 412/202、O/P Cookie、JSVMP、iv8/sdenv/nodenv 补环境、rs-reverse 纯算法、代理 IP 与 Cookie 绑定；含 Claude Code Skill。
 
@@ -34,7 +37,7 @@
 - **Description:** HarmonyOS CI images & toolchain (command-line-tools Docker images for API 23/26)
 
 ### [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea)
-- **Description:** The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.
+- **Description:** Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.
 
 ### [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager)
 - **Description:** misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux
