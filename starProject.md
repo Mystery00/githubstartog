@@ -1,3 +1,6 @@
+### [zuoliangyu/cc-switch-web](https://github.com/zuoliangyu/cc-switch-web)
+- **Description:** ccswitch的web分支
+
 ### [beidouchangxi/BBLL-Revive](https://github.com/beidouchangxi/BBLL-Revive)
 - **Description:** A third-party Bilibili client for Android TV
 
