@@ -1,3 +1,6 @@
+### [zhinea/tinydroid](https://github.com/zhinea/tinydroid)
+- **Description:** An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.
+
 ### [zuoliangyu/cc-switch-web](https://github.com/zuoliangyu/cc-switch-web)
 - **Description:** ccswitch的web分支
 
@@ -299,7 +302,7 @@
 - **Description:** Excalidraw-CN 是支持中文手写和多画布的 Excalidraw 白板工具。Excalidraw-CN  is a whiteboard supporting Chinese hand draw font and multi-canvas based on Excalidraw.
 
 ### [WuKongIM/WuKongIM](https://github.com/WuKongIM/WuKongIM)
-- **Description:** More than just IM 不只是即时通讯(IM)
+- **Description:** More than just IM — Self-hosted realtime messaging, durable AI streaming & multi-agent engine in one Go binary (256-slot Raft) | 不只是即时通讯(IM)
 
 ### [MxIris-LyricsX-Project/LyricsX](https://github.com/MxIris-LyricsX-Project/LyricsX)
 - **Description:** 🎶 Ultimate lyrics app for macOS.
@@ -407,7 +410,7 @@
 - **Description:** #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere
 
 ### [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev)
-- **Description:** A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience
+- **Description:** A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only. 
 
 ### [VigorousPro/TS3-Translation_zh-CN](https://github.com/VigorousPro/TS3-Translation_zh-CN)
 - **Description:** TeamSpeak 3 客户端 简体中文 翻译源文件
