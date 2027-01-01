@@ -1,3 +1,6 @@
+### [9001/copyparty](https://github.com/9001/copyparty)
+- **Description:** Portable file server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, media indexer, thumbnails++ all in one file
+
 ### [zhinea/tinydroid](https://github.com/zhinea/tinydroid)
 - **Description:** An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.
 
